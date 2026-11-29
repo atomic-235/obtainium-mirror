@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:43:54Z",
+  "generated_at": "2026-11-29T20:43:24Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -335,44 +335,36 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/org.schabi.newpipe/"
     },
     {
-      "asset_name": "Librera-FD-10.2.8-fdroid.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.2.8-fdroid.apk",
-      "author": "foobnix",
-      "homepage": "https://github.com/foobnix/LibreraReader",
-      "mirrored_at": "2026-11-26T21:45:00Z",
       "name": "Librera FD",
+      "author": "foobnix",
       "package": "com.foobnix.pro.pdf.reader",
+      "version_name": "10.2.22-fdroid",
+      "version_code": 7791,
+      "sha256": "4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc",
+      "size": 128088077,
+      "asset_name": "Librera-FD-10.2.22-fdroid.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.2.22-fdroid.apk",
+      "upstream_ref": "github:462238271:807864870:4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc",
+      "upstream_tag": "10.2.22",
+      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.2.22",
+      "upstream_asset": "Librera.Fdroid-10.2.22-mupdf-uni.apk",
+      "published_at": "2026-11-29T09:44:16Z",
+      "mirrored_at": "2026-11-29T20:43:18Z",
       "proprietary": false,
-      "published_at": "2026-11-26T10:58:18Z",
+      "homepage": "https://github.com/foobnix/LibreraReader",
       "security_scan": {
+        "scanned_at": "2026-11-29T20:43:13Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-11-26T21:44:53Z",
         "virustotal": {
-          "checked_at": "2026-11-26T21:44:53Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1795703759,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/8c9c5db3df5e9399755744a59d336e59de3e64951357bb26a4e534d2b08419f8",
-          "reputation": 0,
-          "status": "found",
-          "suspicious": 0,
-          "undetected": 67
+          "status": "not_found",
+          "permalink": "https://www.virustotal.com/gui/file/4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc"
         }
       },
-      "sha256": "8c9c5db3df5e9399755744a59d336e59de3e64951357bb26a4e534d2b08419f8",
-      "size": 128050800,
-      "upstream_asset": "Librera.Fdroid-10.2.8-mupdf-uni.apk",
-      "upstream_ref": "github:459288399:795471978:8c9c5db3df5e9399755744a59d336e59de3e64951357bb26a4e534d2b08419f8",
-      "upstream_tag": "10.2.8",
-      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.2.8",
-      "version_code": 7735,
-      "version_name": "10.2.8-fdroid",
       "cert_sha256": [
         "cdf4e1c31c41a55ed72896bf443ce56d50fb34bb933e3189b3ddc2609c90d8f9"
       ],
