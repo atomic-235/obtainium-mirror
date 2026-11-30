@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:43:24Z",
+  "generated_at": "2026-11-30T08:45:09Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -335,36 +335,36 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/org.schabi.newpipe/"
     },
     {
-      "name": "Librera FD",
-      "author": "foobnix",
-      "package": "com.foobnix.pro.pdf.reader",
-      "version_name": "10.2.22-fdroid",
-      "version_code": 7791,
-      "sha256": "4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc",
-      "size": 128088077,
       "asset_name": "Librera-FD-10.2.22-fdroid.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.2.22-fdroid.apk",
+      "author": "foobnix",
+      "homepage": "https://github.com/foobnix/LibreraReader",
+      "mirrored_at": "2026-11-29T20:43:18Z",
+      "name": "Librera FD",
+      "package": "com.foobnix.pro.pdf.reader",
+      "proprietary": false,
+      "published_at": "2026-11-29T09:44:16Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-11-29T20:43:13Z",
+        "virustotal": {
+          "permalink": "https://www.virustotal.com/gui/file/4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc",
+          "status": "not_found"
+        }
+      },
+      "sha256": "4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc",
+      "size": 128088077,
+      "upstream_asset": "Librera.Fdroid-10.2.22-mupdf-uni.apk",
       "upstream_ref": "github:462238271:807864870:4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc",
       "upstream_tag": "10.2.22",
       "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.2.22",
-      "upstream_asset": "Librera.Fdroid-10.2.22-mupdf-uni.apk",
-      "published_at": "2026-11-29T09:44:16Z",
-      "mirrored_at": "2026-11-29T20:43:18Z",
-      "proprietary": false,
-      "homepage": "https://github.com/foobnix/LibreraReader",
-      "security_scan": {
-        "scanned_at": "2026-11-29T20:43:13Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "not_found",
-          "permalink": "https://www.virustotal.com/gui/file/4315c6bdaab4418d627990d0c2287f6e246886938ca7da626f385d2e6fee3efc"
-        }
-      },
+      "version_code": 7791,
+      "version_name": "10.2.22-fdroid",
       "cert_sha256": [
         "cdf4e1c31c41a55ed72896bf443ce56d50fb34bb933e3189b3ddc2609c90d8f9"
       ],
