@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:43:07Z",
+  "generated_at": "2026-12-02T03:08:40Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -621,47 +621,47 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/nodomain.freeyourgadget.gadgetbridge/"
     },
     {
-      "name": "WhatsApp",
-      "author": "WhatsApp",
-      "package": "com.whatsapp",
-      "version_name": "2.26.47.78",
-      "version_code": 264707849,
-      "sha256": "ef6878c7eecef97362f9c63b264e782e887c70e009e79717ca703bdd01ec1287",
-      "size": 164904713,
       "asset_name": "WhatsApp-2.26.47.78.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.47.78.apk",
-      "upstream_ref": "direct:|Mon, 30 Nov 2026 22:44:03 GMT|164904713",
-      "upstream_tag": null,
-      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "upstream_asset": "WhatsApp.apk",
-      "published_at": "Mon, 30 Nov 2026 22:44:03 GMT",
-      "mirrored_at": "2026-12-01T02:42:50Z",
-      "proprietary": true,
+      "author": "WhatsApp",
       "homepage": "https://www.whatsapp.com/android/",
+      "mirrored_at": "2026-12-01T02:42:50Z",
+      "name": "WhatsApp",
+      "package": "com.whatsapp",
+      "proprietary": true,
+      "published_at": "Mon, 30 Nov 2026 22:44:03 GMT",
       "security_scan": {
-        "scanned_at": "2026-12-01T02:42:43Z",
         "apksigner": {
-          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true",
             "Verified using v3.1 scheme (APK Signature Scheme v3.1): true"
-          ]
+          ],
+          "status": "verified"
         },
+        "scanned_at": "2026-12-01T02:42:43Z",
         "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 47,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796082465,
+          "checked_at": "2026-12-01T02:42:43Z",
           "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796082465,
+          "malicious": 0,
           "permalink": "https://www.virustotal.com/gui/file/ef6878c7eecef97362f9c63b264e782e887c70e009e79717ca703bdd01ec1287",
-          "checked_at": "2026-12-01T02:42:43Z"
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 47
         }
       },
+      "sha256": "ef6878c7eecef97362f9c63b264e782e887c70e009e79717ca703bdd01ec1287",
+      "size": 164904713,
+      "upstream_asset": "WhatsApp.apk",
+      "upstream_ref": "direct:|Mon, 30 Nov 2026 22:44:03 GMT|164904713",
+      "upstream_tag": null,
+      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
+      "version_code": 264707849,
+      "version_name": "2.26.47.78",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"
@@ -834,22 +834,22 @@
       "name": "Telegram",
       "author": "Telegram",
       "package": "org.telegram.messenger.web",
-      "version_name": "13.4.0",
-      "version_code": 73719,
-      "sha256": "87bfde0eba52c8b7b3dbd3f3b894778444f3d49e97a61649ba16f997ca70222e",
-      "size": 95223850,
-      "asset_name": "Telegram-13.4.0.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Telegram-13.4.0.apk",
-      "upstream_ref": "direct:\"50c595b9bc0688dd2f9f8c87e7233c7568d92e3d\"||95223850",
+      "version_name": "13.4.2",
+      "version_code": 73949,
+      "sha256": "a24b0f3ff353204b5bd81c502a180567ee92664d88e5708e367eaf308b54056f",
+      "size": 97266331,
+      "asset_name": "Telegram-13.4.2.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Telegram-13.4.2.apk",
+      "upstream_ref": "direct:\"8c03b9f432cf9ca5177ebdea82bc1bdecb267000\"||97266331",
       "upstream_tag": null,
       "upstream_url": "https://telegram.org/dl/android/apk",
       "upstream_asset": "apk",
       "published_at": null,
-      "mirrored_at": "2026-12-01T02:43:07Z",
+      "mirrored_at": "2026-12-02T03:08:40Z",
       "proprietary": true,
       "homepage": "https://telegram.org/android",
       "security_scan": {
-        "scanned_at": "2026-12-01T02:42:59Z",
+        "scanned_at": "2026-12-02T03:08:35Z",
         "apksigner": {
           "status": "verified",
           "schemes": [
@@ -861,13 +861,13 @@
           "status": "found",
           "malicious": 0,
           "suspicious": 0,
-          "undetected": 63,
+          "undetected": 65,
           "harmless": 0,
           "reputation": 0,
-          "last_analysis_date": 1796075033,
+          "last_analysis_date": 1796177486,
           "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/87bfde0eba52c8b7b3dbd3f3b894778444f3d49e97a61649ba16f997ca70222e",
-          "checked_at": "2026-12-01T02:42:59Z"
+          "permalink": "https://www.virustotal.com/gui/file/a24b0f3ff353204b5bd81c502a180567ee92664d88e5708e367eaf308b54056f",
+          "checked_at": "2026-12-02T03:08:35Z"
         }
       },
       "cert_sha256": [

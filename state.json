@@ -810,14 +810,14 @@
       "version_name": "0.29.3"
     },
     "org.telegram.messenger.web": {
-      "asset_name": "Telegram-13.4.0.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Telegram-13.4.0.apk",
+      "asset_name": "Telegram-13.4.2.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Telegram-13.4.2.apk",
       "author": "Telegram",
       "cert_sha256": [
         "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
       ],
       "homepage": "https://telegram.org/android",
-      "mirrored_at": "2026-12-01T02:43:07Z",
+      "mirrored_at": "2026-12-02T03:08:40Z",
       "name": "Telegram",
       "package": "org.telegram.messenger.web",
       "proprietary": true,
@@ -830,28 +830,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-01T02:42:59Z",
+        "scanned_at": "2026-12-02T03:08:35Z",
         "virustotal": {
-          "checked_at": "2026-12-01T02:42:59Z",
+          "checked_at": "2026-12-02T03:08:35Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1796075033,
+          "last_analysis_date": 1796177486,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/87bfde0eba52c8b7b3dbd3f3b894778444f3d49e97a61649ba16f997ca70222e",
+          "permalink": "https://www.virustotal.com/gui/file/a24b0f3ff353204b5bd81c502a180567ee92664d88e5708e367eaf308b54056f",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 63
+          "undetected": 65
         }
       },
-      "sha256": "87bfde0eba52c8b7b3dbd3f3b894778444f3d49e97a61649ba16f997ca70222e",
-      "size": 95223850,
+      "sha256": "a24b0f3ff353204b5bd81c502a180567ee92664d88e5708e367eaf308b54056f",
+      "size": 97266331,
       "upstream_asset": "apk",
-      "upstream_ref": "direct:\"50c595b9bc0688dd2f9f8c87e7233c7568d92e3d\"||95223850",
+      "upstream_ref": "direct:\"8c03b9f432cf9ca5177ebdea82bc1bdecb267000\"||97266331",
       "upstream_tag": null,
       "upstream_url": "https://telegram.org/dl/android/apk",
-      "version_code": 73719,
-      "version_name": "13.4.0"
+      "version_code": 73949,
+      "version_name": "13.4.2"
     }
   },
   "schema": 1
