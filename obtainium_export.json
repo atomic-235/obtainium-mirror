@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-02T03:08:40Z",
+  "exportedAt": "2026-12-03T07:54:44Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -135,8 +135,8 @@
       "author": "OpenAppsLabs",
       "name": "Coffee",
       "installedVersion": null,
-      "latestVersion": "1.6.1",
-      "apkUrls": "[[\"Coffee-1.6.1.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Coffee-1.6.1.apk\"]]",
+      "latestVersion": "1.7.0",
+      "apkUrls": "[[\"Coffee-1.7.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Coffee-1.7.0.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -146,11 +146,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/OpenAppsLabs/Coffee/releases/tag/v1.6.1",
+      "releaseUrl": "https://github.com/OpenAppsLabs/Coffee/releases/tag/v1.7.0",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 3987335
+      "apkSizeBytes": 3933926
     },
     {
       "id": "dev.chungjungsoo.gptmobile",
@@ -319,8 +319,8 @@
       "author": "venice.ai",
       "name": "Venice AI",
       "installedVersion": null,
-      "latestVersion": "1.17.22",
-      "apkUrls": "[[\"Venice-AI-1.17.22.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.22.apk\"]]",
+      "latestVersion": "1.17.23",
+      "apkUrls": "[[\"Venice-AI-1.17.23.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.23.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -330,11 +330,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/veniceai/venice-android/releases/tag/v1.17.22-15d3854d-db88-4218-8fa6-e334f7c138ee",
+      "releaseUrl": "https://github.com/veniceai/venice-android/releases/tag/v1.17.23-c39b8527-2c7b-4cfd-be10-67b2ad17de4c",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 225221722
+      "apkSizeBytes": 226191208
     },
     {
       "id": "nodomain.freeyourgadget.gadgetbridge",
@@ -365,8 +365,8 @@
       "author": "WhatsApp",
       "name": "WhatsApp",
       "installedVersion": null,
-      "latestVersion": "2.26.47.78",
-      "apkUrls": "[[\"WhatsApp-2.26.47.78.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.47.78.apk\"]]",
+      "latestVersion": "2.26.47.83",
+      "apkUrls": "[[\"WhatsApp-2.26.47.83.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.47.83.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -380,7 +380,7 @@
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 164904713
+      "apkSizeBytes": 164937481
     },
     {
       "id": "ch.protonvpn.android.reproducible",
@@ -388,8 +388,8 @@
       "author": "ProtonVPN",
       "name": "Proton VPN",
       "installedVersion": null,
-      "latestVersion": "5.21.57.0",
-      "apkUrls": "[[\"Proton-VPN-5.21.57.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-VPN-5.21.57.0.apk\"]]",
+      "latestVersion": "5.22.3.0",
+      "apkUrls": "[[\"Proton-VPN-5.22.3.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-VPN-5.22.3.0.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -399,11 +399,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/ProtonVPN/android-app/releases/tag/5.21.57.0",
+      "releaseUrl": "https://github.com/ProtonVPN/android-app/releases/tag/5.22.3.0",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 61133400
+      "apkSizeBytes": 59693439
     },
     {
       "id": "io.simplelogin.android.fdroid",
