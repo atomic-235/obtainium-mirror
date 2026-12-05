@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:31:13Z",
+  "generated_at": "2026-12-05T15:35:41Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -47,44 +47,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/dev.imranr.obtainium/"
     },
     {
-      "name": "OSS Document Scanner",
-      "author": "ossappscollective",
-      "package": "com.akylas.documentscanner",
-      "version_name": "2.00.2.168",
-      "version_code": 168,
-      "sha256": "ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
-      "size": 13308636,
       "asset_name": "OSS-Document-Scanner-2.00.2.168.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.2.168.apk",
+      "author": "ossappscollective",
+      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
+      "mirrored_at": "2026-12-05T15:31:04Z",
+      "name": "OSS Document Scanner",
+      "package": "com.akylas.documentscanner",
+      "proprietary": false,
+      "published_at": "2026-12-05T13:30:38Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-05T15:31:02Z",
+        "virustotal": {
+          "checked_at": "2026-12-05T15:31:02Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796477762,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 65
+        }
+      },
+      "sha256": "ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
+      "size": 13308636,
+      "upstream_asset": "app-arm64-v8a-release.apk",
       "upstream_ref": "github:470346220:836807549:ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
       "upstream_tag": "com.akylas.documentscanner/android/github/2.00.2/168",
       "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.2/168",
-      "upstream_asset": "app-arm64-v8a-release.apk",
-      "published_at": "2026-12-05T13:30:38Z",
-      "mirrored_at": "2026-12-05T15:31:04Z",
-      "proprietary": false,
-      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
-      "security_scan": {
-        "scanned_at": "2026-12-05T15:31:02Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 65,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796477762,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
-          "checked_at": "2026-12-05T15:31:02Z"
-        }
-      },
+      "version_code": 168,
+      "version_name": "2.00.2.168",
       "cert_sha256": [
         "0d10aa10e03a7e769722be4388be63bd157a7b7bf196fb3cebab8737f96ca871"
       ],
