@@ -428,22 +428,25 @@ def gh_cli(args: list[str], check: bool = True) -> subprocess.CompletedProcess[s
     return result
 
 
-def get_release_assets() -> dict[str, int]:
+def get_mirror_release() -> dict[str, Any] | None:
     if not REPO or not GH_TOKEN:
+        raise RuntimeError("Repository and GH_TOKEN are required to look up release assets")
+    response = GH.get(f"{GITHUB_API}/repos/{REPO}/releases/tags/{RELEASE_TAG}", timeout=60)
+    if response.status_code == 404:
+        return None
+    response.raise_for_status()
+    return response.json()
+
+
+def get_release_assets() -> dict[str, int]:
+    data = get_mirror_release()
+    if data is None:
         return {}
-    result = gh_cli(
-        ["api", f"repos/{REPO}/releases/tags/{RELEASE_TAG}"],
-        check=False,
-    )
-    if result.returncode != 0:
-        return {}
-    data = json.loads(result.stdout)
     return {asset["name"]: asset["id"] for asset in data.get("assets", [])}
 
 
 def ensure_release() -> None:
-    result = gh_cli(["api", f"repos/{REPO}/releases/tags/{RELEASE_TAG}"], check=False)
-    if result.returncode == 0:
+    if get_mirror_release() is not None:
         return
     log(f"Creating release {RELEASE_TAG}")
     gh_cli(
@@ -647,10 +650,12 @@ def sync_app(
             and previous.get("asset_name") == asset_name
         )
 
-        if same_apk:
+        if same_apk and not remote_missing:
             log(f"[{package}] bytes unchanged, refreshing upstream reference only")
             security_scan = previous.get("security_scan") or scan_apk(str(apk_path), digest, package)
         else:
+            if same_apk:
+                log(f"[{package}] release asset missing; restoring it")
             security_scan = scan_apk(str(apk_path), digest, package)
             if not dry_run:
                 upload_asset(apk_path, asset_name)
@@ -677,12 +682,16 @@ def sync_app(
             "upstream_url": resolved.release_url,
             "upstream_asset": resolved.asset_name,
             "published_at": resolved.published_at,
-            "mirrored_at": previous.get("mirrored_at") if same_apk and previous else now_iso(),
+            "mirrored_at": (
+                previous.get("mirrored_at")
+                if same_apk and not remote_missing and previous
+                else now_iso()
+            ),
             "proprietary": bool(app.get("proprietary", False)),
             "homepage": app.get("homepage", ""),
             "security_scan": security_scan,
         }
-    return "updated" if not same_apk else "refreshed"
+    return "refreshed" if same_apk and not remote_missing else "updated"
 
 
 # ---------------------------------------------------------------------------

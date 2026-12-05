@@ -17,7 +17,8 @@ A GitHub Actions workflow runs every six hours (and on demand):
 
 1. Resolves the newest stable release/asset for each entry in `apps.yaml`
    (GitHub Releases, Codeberg/Forgejo Releases, or a direct APK URL).
-2. Skips the download when the upstream release/asset reference has not changed.
+2. Skips the download when the upstream reference has not changed and the
+   mirrored asset still exists; restores missing assets after verification.
 3. Downloads the asset and verifies:
    - the upstream SHA-256 digest, when the forge publishes one;
    - the Android package name;
@@ -26,7 +27,7 @@ A GitHub Actions workflow runs every six hours (and on demand):
    - `apksigner` accepts the APK signature;
    - VirusTotal does not flag the APK (optional, hash lookup only).
 4. Uploads the APK to the [`apk-mirror`](../../releases/tag/apk-mirror) release
-   as `<package>__<versionCode>__<versionName>.apk`.
+   as `<app-name>-<versionName>.apk`.
 5. Regenerates `state.json`, the Pages catalog, and `obtainium_export.json`.
 
 APKs are **never rebuilt or re-signed**. The bytes and the signature are the
