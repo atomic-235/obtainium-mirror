@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:06:07Z",
+  "generated_at": "2026-12-05T15:31:13Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -47,44 +47,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/dev.imranr.obtainium/"
     },
     {
-      "asset_name": "OSS-Document-Scanner-2.00.1.167.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.1.167.apk",
-      "author": "ossappscollective",
-      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
-      "mirrored_at": "2026-11-25T08:52:56Z",
       "name": "OSS Document Scanner",
+      "author": "ossappscollective",
       "package": "com.akylas.documentscanner",
+      "version_name": "2.00.2.168",
+      "version_code": 168,
+      "sha256": "ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
+      "size": 13308636,
+      "asset_name": "OSS-Document-Scanner-2.00.2.168.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.2.168.apk",
+      "upstream_ref": "github:470346220:836807549:ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
+      "upstream_tag": "com.akylas.documentscanner/android/github/2.00.2/168",
+      "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.2/168",
+      "upstream_asset": "app-arm64-v8a-release.apk",
+      "published_at": "2026-12-05T13:30:38Z",
+      "mirrored_at": "2026-12-05T15:31:04Z",
       "proprietary": false,
-      "published_at": "2026-11-24T22:44:24Z",
+      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
       "security_scan": {
+        "scanned_at": "2026-12-05T15:31:02Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-11-25T08:52:53Z",
         "virustotal": {
-          "checked_at": "2026-11-25T08:52:53Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1795563099,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/46ce6f3f783ab68ca0ccdd8395a630ee98468061fbd1282ee0811b6285cab2ef",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 67
+          "undetected": 65,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1796477762,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
+          "checked_at": "2026-12-05T15:31:02Z"
         }
       },
-      "sha256": "46ce6f3f783ab68ca0ccdd8395a630ee98468061fbd1282ee0811b6285cab2ef",
-      "size": 13131089,
-      "upstream_asset": "app-arm64-v8a-release.apk",
-      "upstream_ref": "github:457423115:789152338:46ce6f3f783ab68ca0ccdd8395a630ee98468061fbd1282ee0811b6285cab2ef",
-      "upstream_tag": "com.akylas.documentscanner/android/github/2.00.1/167",
-      "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.1/167",
-      "version_code": 167,
-      "version_name": "2.00.1.167",
       "cert_sha256": [
         "0d10aa10e03a7e769722be4388be63bd157a7b7bf196fb3cebab8737f96ca871"
       ],
@@ -379,44 +379,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.foobnix.pro.pdf.reader/"
     },
     {
-      "name": "RSAF",
-      "author": "chenxiaolong",
-      "package": "com.chiller3.rsaf",
-      "version_name": "4.19",
-      "version_code": 267010,
-      "sha256": "2631e3c59cc64fab13fee44e85fe69ae98b5664bdc24a10f9c3c2d324901eb44",
-      "size": 74322287,
       "asset_name": "RSAF-4.19.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.19.apk",
+      "author": "chenxiaolong",
+      "homepage": "https://github.com/chenxiaolong/RSAF",
+      "mirrored_at": "2026-12-05T08:06:02Z",
+      "name": "RSAF",
+      "package": "com.chiller3.rsaf",
+      "proprietary": false,
+      "published_at": "2026-12-04T23:59:04Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-05T08:05:57Z",
+        "virustotal": {
+          "checked_at": "2026-12-05T08:05:57Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796428828,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/2631e3c59cc64fab13fee44e85fe69ae98b5664bdc24a10f9c3c2d324901eb44",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 60
+        }
+      },
+      "sha256": "2631e3c59cc64fab13fee44e85fe69ae98b5664bdc24a10f9c3c2d324901eb44",
+      "size": 74322287,
+      "upstream_asset": "RSAF-4.19-arm64-v8a-release.apk",
       "upstream_ref": "github:469862162:834500500:2631e3c59cc64fab13fee44e85fe69ae98b5664bdc24a10f9c3c2d324901eb44",
       "upstream_tag": "v4.19",
       "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.19",
-      "upstream_asset": "RSAF-4.19-arm64-v8a-release.apk",
-      "published_at": "2026-12-04T23:59:04Z",
-      "mirrored_at": "2026-12-05T08:06:02Z",
-      "proprietary": false,
-      "homepage": "https://github.com/chenxiaolong/RSAF",
-      "security_scan": {
-        "scanned_at": "2026-12-05T08:05:57Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 60,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796428828,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/2631e3c59cc64fab13fee44e85fe69ae98b5664bdc24a10f9c3c2d324901eb44",
-          "checked_at": "2026-12-05T08:05:57Z"
-        }
-      },
+      "version_code": 267010,
+      "version_name": "4.19",
       "cert_sha256": [
         "b2506499bea1c5a6e658f07be6773fe486999dc124204c6522af7407503ac9f9"
       ],
