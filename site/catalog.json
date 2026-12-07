@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:44:59Z",
+  "generated_at": "2026-12-07T08:39:00Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -172,45 +172,45 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/helium314.keyboard/"
     },
     {
-      "asset_name": "KeePassDX-4.5.9.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.5.9.apk",
-      "author": "Kunzisoft",
-      "homepage": "https://github.com/Kunzisoft/KeePassDX",
-      "mirrored_at": "2026-11-24T00:07:18Z",
       "name": "KeePassDX",
+      "author": "Kunzisoft",
       "package": "com.kunzisoft.keepass.libre",
+      "version_name": "4.6.0",
+      "version_code": 46001,
+      "sha256": "6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef",
+      "size": 16919790,
+      "asset_name": "KeePassDX-4.6.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.0.apk",
+      "upstream_ref": "github:471599975:842865054:6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef",
+      "upstream_tag": "4.6.0",
+      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.0",
+      "upstream_asset": "KeePassDX-4.6.0-libre.apk",
+      "published_at": "2026-12-06T22:42:55Z",
+      "mirrored_at": "2026-12-07T08:38:46Z",
       "proprietary": false,
-      "published_at": "2026-11-23T22:12:48Z",
+      "homepage": "https://github.com/Kunzisoft/KeePassDX",
       "security_scan": {
+        "scanned_at": "2026-12-07T08:38:42Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-11-24T00:07:14Z",
         "virustotal": {
-          "checked_at": "2026-11-24T00:07:14Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1795472059,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/7f99ce824be52c070b43e7e29075a0460847598fcffbe251a71a7a03e0bd173d",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 63
+          "undetected": 64,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1796631023,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/6a57be6ab3d8995e3c2880b7b82c4addcafdec29ddfbb0363511bfe182ec8bef",
+          "checked_at": "2026-12-07T08:38:42Z"
         }
       },
-      "sha256": "7f99ce824be52c070b43e7e29075a0460847598fcffbe251a71a7a03e0bd173d",
-      "size": 16831506,
-      "upstream_asset": "KeePassDX-4.5.9-libre.apk",
-      "upstream_ref": "github:456059004:784735048:7f99ce824be52c070b43e7e29075a0460847598fcffbe251a71a7a03e0bd173d",
-      "upstream_tag": "4.5.9",
-      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.5.9",
-      "version_code": 45900,
-      "version_name": "4.5.9",
       "cert_sha256": [
         "7d55b8af210381aabf960f07e17cf7857b6d2a642ca2da6bf0bdf1b200362f04"
       ],
