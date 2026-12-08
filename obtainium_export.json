@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-08T02:22:29Z",
+  "exportedAt": "2026-12-08T18:50:37Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -319,8 +319,8 @@
       "author": "venice.ai",
       "name": "Venice AI",
       "installedVersion": null,
-      "latestVersion": "1.17.23",
-      "apkUrls": "[[\"Venice-AI-1.17.23.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.23.apk\"]]",
+      "latestVersion": "1.17.24",
+      "apkUrls": "[[\"Venice-AI-1.17.24.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.24.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -330,11 +330,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/veniceai/venice-android/releases/tag/v1.17.23-c39b8527-2c7b-4cfd-be10-67b2ad17de4c",
+      "releaseUrl": "https://github.com/veniceai/venice-android/releases/tag/v1.17.24-fb3d1c1a-c272-487d-9570-be9d44d43cf8",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 226191208
+      "apkSizeBytes": 228016756
     },
     {
       "id": "nodomain.freeyourgadget.gadgetbridge",

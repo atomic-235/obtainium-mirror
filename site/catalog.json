@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:22:29Z",
+  "generated_at": "2026-12-08T18:50:37Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -379,44 +379,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.foobnix.pro.pdf.reader/"
     },
     {
-      "name": "RSAF",
-      "author": "chenxiaolong",
-      "package": "com.chiller3.rsaf",
-      "version_name": "4.20",
-      "version_code": 267266,
-      "sha256": "4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
-      "size": 74328675,
       "asset_name": "RSAF-4.20.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.20.apk",
+      "author": "chenxiaolong",
+      "homepage": "https://github.com/chenxiaolong/RSAF",
+      "mirrored_at": "2026-12-08T02:21:57Z",
+      "name": "RSAF",
+      "package": "com.chiller3.rsaf",
+      "proprietary": false,
+      "published_at": "2026-12-07T23:55:24Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-08T02:21:51Z",
+        "virustotal": {
+          "checked_at": "2026-12-08T02:21:51Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796687780,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 66
+        }
+      },
+      "sha256": "4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
+      "size": 74328675,
+      "upstream_asset": "RSAF-4.20-arm64-v8a-release.apk",
       "upstream_ref": "github:473042049:847913770:4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
       "upstream_tag": "v4.20",
       "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.20",
-      "upstream_asset": "RSAF-4.20-arm64-v8a-release.apk",
-      "published_at": "2026-12-07T23:55:24Z",
-      "mirrored_at": "2026-12-08T02:21:57Z",
-      "proprietary": false,
-      "homepage": "https://github.com/chenxiaolong/RSAF",
-      "security_scan": {
-        "scanned_at": "2026-12-08T02:21:51Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 66,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796687780,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
-          "checked_at": "2026-12-08T02:21:51Z"
-        }
-      },
+      "version_code": 267266,
+      "version_name": "4.20",
       "cert_sha256": [
         "b2506499bea1c5a6e658f07be6773fe486999dc124204c6522af7407503ac9f9"
       ],
@@ -547,44 +547,36 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/ch.protonmail.android/"
     },
     {
-      "asset_name": "Venice-AI-1.17.23.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.23.apk",
-      "author": "venice.ai",
-      "homepage": "https://venice.ai/lp/download",
-      "mirrored_at": "2026-12-03T07:54:15Z",
       "name": "Venice AI",
+      "author": "venice.ai",
       "package": "com.ai.venice",
+      "version_name": "1.17.24",
+      "version_code": 224,
+      "sha256": "75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
+      "size": 228016756,
+      "asset_name": "Venice-AI-1.17.24.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.24.apk",
+      "upstream_ref": "github:474077998:851476193:75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
+      "upstream_tag": "v1.17.24-fb3d1c1a-c272-487d-9570-be9d44d43cf8",
+      "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.24-fb3d1c1a-c272-487d-9570-be9d44d43cf8",
+      "upstream_asset": "venice.apk",
+      "published_at": "2026-12-08T17:19:48Z",
+      "mirrored_at": "2026-12-08T18:50:33Z",
       "proprietary": true,
-      "published_at": "2026-12-02T14:13:06Z",
+      "homepage": "https://venice.ai/lp/download",
       "security_scan": {
+        "scanned_at": "2026-12-08T18:50:21Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-12-03T07:54:06Z",
         "virustotal": {
-          "checked_at": "2026-12-03T07:54:06Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1796225556,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/8fcbce4a4237cfa6a6778c3d28c17c679eadba18be773c5f814bd06cf3bb38cb",
-          "reputation": 0,
-          "status": "found",
-          "suspicious": 0,
-          "undetected": 46
+          "status": "not_found",
+          "permalink": "https://www.virustotal.com/gui/file/75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6"
         }
       },
-      "sha256": "8fcbce4a4237cfa6a6778c3d28c17c679eadba18be773c5f814bd06cf3bb38cb",
-      "size": 226191208,
-      "upstream_asset": "venice.apk",
-      "upstream_ref": "github:466406900:822549072:8fcbce4a4237cfa6a6778c3d28c17c679eadba18be773c5f814bd06cf3bb38cb",
-      "upstream_tag": "v1.17.23-c39b8527-2c7b-4cfd-be10-67b2ad17de4c",
-      "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.23-c39b8527-2c7b-4cfd-be10-67b2ad17de4c",
-      "version_code": 221,
-      "version_name": "1.17.23",
       "cert_sha256": [
         "bc1275ee9284a76d936782baaa8e8d6fd5c2a6ecbaef1d84a3a7222908975a5d"
       ],
@@ -629,47 +621,47 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/nodomain.freeyourgadget.gadgetbridge/"
     },
     {
-      "name": "WhatsApp",
-      "author": "WhatsApp",
-      "package": "com.whatsapp",
-      "version_name": "2.26.48.75",
-      "version_code": 264807549,
-      "sha256": "8f3e9509a198e4a435a0ce8655a48bc8845cf870ff44254c1a829cef96aa260c",
-      "size": 168748407,
       "asset_name": "WhatsApp-2.26.48.75.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.48.75.apk",
-      "upstream_ref": "direct:|Mon, 07 Dec 2026 17:02:14 GMT|168748407",
-      "upstream_tag": null,
-      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "upstream_asset": "WhatsApp.apk",
-      "published_at": "Mon, 07 Dec 2026 17:02:14 GMT",
-      "mirrored_at": "2026-12-08T02:22:14Z",
-      "proprietary": true,
+      "author": "WhatsApp",
       "homepage": "https://www.whatsapp.com/android/",
+      "mirrored_at": "2026-12-08T02:22:14Z",
+      "name": "WhatsApp",
+      "package": "com.whatsapp",
+      "proprietary": true,
+      "published_at": "Mon, 07 Dec 2026 17:02:14 GMT",
       "security_scan": {
-        "scanned_at": "2026-12-08T02:22:07Z",
         "apksigner": {
-          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true",
             "Verified using v3.1 scheme (APK Signature Scheme v3.1): true"
-          ]
+          ],
+          "status": "verified"
         },
+        "scanned_at": "2026-12-08T02:22:07Z",
         "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 54,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796667599,
+          "checked_at": "2026-12-08T02:22:07Z",
           "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796667599,
+          "malicious": 0,
           "permalink": "https://www.virustotal.com/gui/file/8f3e9509a198e4a435a0ce8655a48bc8845cf870ff44254c1a829cef96aa260c",
-          "checked_at": "2026-12-08T02:22:07Z"
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 54
         }
       },
+      "sha256": "8f3e9509a198e4a435a0ce8655a48bc8845cf870ff44254c1a829cef96aa260c",
+      "size": 168748407,
+      "upstream_asset": "WhatsApp.apk",
+      "upstream_ref": "direct:|Mon, 07 Dec 2026 17:02:14 GMT|168748407",
+      "upstream_tag": null,
+      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
+      "version_code": 264807549,
+      "version_name": "2.26.48.75",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"
@@ -839,45 +831,45 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.geeksville.mesh/"
     },
     {
-      "name": "Telegram",
-      "author": "Telegram",
-      "package": "org.telegram.messenger.web",
-      "version_name": "13.4.6",
-      "version_code": 74219,
-      "sha256": "aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520",
-      "size": 98112194,
       "asset_name": "Telegram-13.4.6.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Telegram-13.4.6.apk",
-      "upstream_ref": "direct:\"83c510cc9a5458e45300a6007750165cbc62a7e9\"||98112194",
-      "upstream_tag": null,
-      "upstream_url": "https://telegram.org/dl/android/apk",
-      "upstream_asset": "apk",
-      "published_at": null,
-      "mirrored_at": "2026-12-08T02:22:29Z",
-      "proprietary": true,
+      "author": "Telegram",
       "homepage": "https://telegram.org/android",
+      "mirrored_at": "2026-12-08T02:22:29Z",
+      "name": "Telegram",
+      "package": "org.telegram.messenger.web",
+      "proprietary": true,
+      "published_at": null,
       "security_scan": {
-        "scanned_at": "2026-12-08T02:22:23Z",
         "apksigner": {
-          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
+          ],
+          "status": "verified"
         },
+        "scanned_at": "2026-12-08T02:22:23Z",
         "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 37,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796674625,
+          "checked_at": "2026-12-08T02:22:23Z",
           "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796674625,
+          "malicious": 0,
           "permalink": "https://www.virustotal.com/gui/file/aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520",
-          "checked_at": "2026-12-08T02:22:23Z"
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 37
         }
       },
+      "sha256": "aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520",
+      "size": 98112194,
+      "upstream_asset": "apk",
+      "upstream_ref": "direct:\"83c510cc9a5458e45300a6007750165cbc62a7e9\"||98112194",
+      "upstream_tag": null,
+      "upstream_url": "https://telegram.org/dl/android/apk",
+      "version_code": 74219,
+      "version_name": "13.4.6",
       "cert_sha256": [
         "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
       ],
