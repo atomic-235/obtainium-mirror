@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-08T18:50:37Z",
+  "exportedAt": "2026-12-09T11:44:52Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -43,8 +43,8 @@
       "author": "ossappscollective",
       "name": "OSS Document Scanner",
       "installedVersion": null,
-      "latestVersion": "2.00.2.168",
-      "apkUrls": "[[\"OSS-Document-Scanner-2.00.2.168.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.2.168.apk\"]]",
+      "latestVersion": "2.00.3.169",
+      "apkUrls": "[[\"OSS-Document-Scanner-2.00.3.169.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.3.169.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -54,11 +54,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.2/168",
+      "releaseUrl": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.3/169",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 13308636
+      "apkSizeBytes": 13321270
     },
     {
       "id": "app.hiddify.com",
@@ -227,8 +227,8 @@
       "author": "chenxiaolong",
       "name": "RSAF",
       "installedVersion": null,
-      "latestVersion": "4.20",
-      "apkUrls": "[[\"RSAF-4.20.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.20.apk\"]]",
+      "latestVersion": "4.21",
+      "apkUrls": "[[\"RSAF-4.21.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.21.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -238,11 +238,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.20",
+      "releaseUrl": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.21",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 74328675
+      "apkSizeBytes": 74350759
     },
     {
       "id": "de.seemoo.at_tracking_detection.release",
@@ -296,8 +296,8 @@
       "author": "ProtonMail",
       "name": "Proton Mail",
       "installedVersion": null,
-      "latestVersion": "7.12.4",
-      "apkUrls": "[[\"Proton-Mail-7.12.4.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.4.apk\"]]",
+      "latestVersion": "7.12.13",
+      "apkUrls": "[[\"Proton-Mail-7.12.13.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.13.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -307,11 +307,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.4(19338)",
+      "releaseUrl": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.13(19432)",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 175441570
+      "apkSizeBytes": 177700188
     },
     {
       "id": "com.ai.venice",

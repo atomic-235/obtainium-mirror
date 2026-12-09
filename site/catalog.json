@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:50:37Z",
+  "generated_at": "2026-12-09T11:44:52Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -47,44 +47,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/dev.imranr.obtainium/"
     },
     {
-      "asset_name": "OSS-Document-Scanner-2.00.2.168.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.2.168.apk",
-      "author": "ossappscollective",
-      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
-      "mirrored_at": "2026-12-05T15:31:04Z",
       "name": "OSS Document Scanner",
+      "author": "ossappscollective",
       "package": "com.akylas.documentscanner",
+      "version_name": "2.00.3.169",
+      "version_code": 169,
+      "sha256": "9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
+      "size": 13321270,
+      "asset_name": "OSS-Document-Scanner-2.00.3.169.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.3.169.apk",
+      "upstream_ref": "github:474378274:852445999:9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
+      "upstream_tag": "com.akylas.documentscanner/android/github/2.00.3/169",
+      "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.3/169",
+      "upstream_asset": "app-arm64-v8a-release.apk",
+      "published_at": "2026-12-08T21:48:16Z",
+      "mirrored_at": "2026-12-09T11:44:06Z",
       "proprietary": false,
-      "published_at": "2026-12-05T13:30:38Z",
+      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
       "security_scan": {
+        "scanned_at": "2026-12-09T11:44:02Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-12-05T15:31:02Z",
         "virustotal": {
-          "checked_at": "2026-12-05T15:31:02Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1796477762,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 65
+          "undetected": 61,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1796766912,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
+          "checked_at": "2026-12-09T11:44:02Z"
         }
       },
-      "sha256": "ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
-      "size": 13308636,
-      "upstream_asset": "app-arm64-v8a-release.apk",
-      "upstream_ref": "github:470346220:836807549:ec24a6a4a2586cf58e9681a5d64939828135f9af6b7a34c726a866d2de74ef42",
-      "upstream_tag": "com.akylas.documentscanner/android/github/2.00.2/168",
-      "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.2/168",
-      "version_code": 168,
-      "version_name": "2.00.2.168",
       "cert_sha256": [
         "0d10aa10e03a7e769722be4388be63bd157a7b7bf196fb3cebab8737f96ca871"
       ],
@@ -379,44 +379,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.foobnix.pro.pdf.reader/"
     },
     {
-      "asset_name": "RSAF-4.20.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.20.apk",
-      "author": "chenxiaolong",
-      "homepage": "https://github.com/chenxiaolong/RSAF",
-      "mirrored_at": "2026-12-08T02:21:57Z",
       "name": "RSAF",
+      "author": "chenxiaolong",
       "package": "com.chiller3.rsaf",
+      "version_name": "4.21",
+      "version_code": 267522,
+      "sha256": "832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
+      "size": 74350759,
+      "asset_name": "RSAF-4.21.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.21.apk",
+      "upstream_ref": "github:474612429:853398397:832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
+      "upstream_tag": "v4.21",
+      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.21",
+      "upstream_asset": "RSAF-4.21-arm64-v8a-release.apk",
+      "published_at": "2026-12-09T02:49:46Z",
+      "mirrored_at": "2026-12-09T11:44:24Z",
       "proprietary": false,
-      "published_at": "2026-12-07T23:55:24Z",
+      "homepage": "https://github.com/chenxiaolong/RSAF",
       "security_scan": {
+        "scanned_at": "2026-12-09T11:44:19Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-12-08T02:21:51Z",
         "virustotal": {
-          "checked_at": "2026-12-08T02:21:51Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1796687780,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 66
+          "undetected": 66,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1796784686,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
+          "checked_at": "2026-12-09T11:44:19Z"
         }
       },
-      "sha256": "4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
-      "size": 74328675,
-      "upstream_asset": "RSAF-4.20-arm64-v8a-release.apk",
-      "upstream_ref": "github:473042049:847913770:4d0ed8b91194bbc499b8603b4919438e3063c4d71b88798366ae46cae3b3db0b",
-      "upstream_tag": "v4.20",
-      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.20",
-      "version_code": 267266,
-      "version_name": "4.20",
       "cert_sha256": [
         "b2506499bea1c5a6e658f07be6773fe486999dc124204c6522af7407503ac9f9"
       ],
@@ -503,80 +503,80 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/me.proton.android.drive/"
     },
     {
-      "asset_name": "Proton-Mail-7.12.4.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.4.apk",
-      "author": "ProtonMail",
-      "homepage": "https://github.com/ProtonMail/android-mail",
-      "mirrored_at": "2026-11-24T22:38:37Z",
       "name": "Proton Mail",
+      "author": "ProtonMail",
       "package": "ch.protonmail.android",
+      "version_name": "7.12.13",
+      "version_code": 19432,
+      "sha256": "dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
+      "size": 177700188,
+      "asset_name": "Proton-Mail-7.12.13.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.13.apk",
+      "upstream_ref": "github:474859190:854480593:dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
+      "upstream_tag": "7.12.13(19432)",
+      "upstream_url": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.13(19432)",
+      "upstream_asset": "ProtonMail-7.12.13_19432.apk",
+      "published_at": "2026-12-09T08:37:34Z",
+      "mirrored_at": "2026-12-09T11:44:47Z",
       "proprietary": false,
-      "published_at": "2026-11-24T13:14:50Z",
+      "homepage": "https://github.com/ProtonMail/android-mail",
       "security_scan": {
+        "scanned_at": "2026-12-09T11:44:35Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v3 scheme (APK Signature Scheme v3): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-11-24T22:38:23Z",
         "virustotal": {
-          "checked_at": "2026-11-24T22:38:23Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1795526454,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/77549e16b23eb6b4dff2aa9f37d02c452c2bccbed8344ab92852a0ed83c9e9d9",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 65
+          "undetected": 64,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1796648559,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
+          "checked_at": "2026-12-09T11:44:35Z"
         }
       },
-      "sha256": "77549e16b23eb6b4dff2aa9f37d02c452c2bccbed8344ab92852a0ed83c9e9d9",
-      "size": 175441570,
-      "upstream_asset": "ProtonMail-7.12.4_19338.apk",
-      "upstream_ref": "github:456774449:787252435:77549e16b23eb6b4dff2aa9f37d02c452c2bccbed8344ab92852a0ed83c9e9d9",
-      "upstream_tag": "7.12.4(19338)",
-      "upstream_url": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.4(19338)",
-      "version_code": 19338,
-      "version_name": "7.12.4",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/ch.protonmail.android/"
     },
     {
-      "name": "Venice AI",
-      "author": "venice.ai",
-      "package": "com.ai.venice",
-      "version_name": "1.17.24",
-      "version_code": 224,
-      "sha256": "75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
-      "size": 228016756,
       "asset_name": "Venice-AI-1.17.24.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.24.apk",
+      "author": "venice.ai",
+      "homepage": "https://venice.ai/lp/download",
+      "mirrored_at": "2026-12-08T18:50:33Z",
+      "name": "Venice AI",
+      "package": "com.ai.venice",
+      "proprietary": true,
+      "published_at": "2026-12-08T17:19:48Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-08T18:50:21Z",
+        "virustotal": {
+          "permalink": "https://www.virustotal.com/gui/file/75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
+          "status": "not_found"
+        }
+      },
+      "sha256": "75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
+      "size": 228016756,
+      "upstream_asset": "venice.apk",
       "upstream_ref": "github:474077998:851476193:75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
       "upstream_tag": "v1.17.24-fb3d1c1a-c272-487d-9570-be9d44d43cf8",
       "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.24-fb3d1c1a-c272-487d-9570-be9d44d43cf8",
-      "upstream_asset": "venice.apk",
-      "published_at": "2026-12-08T17:19:48Z",
-      "mirrored_at": "2026-12-08T18:50:33Z",
-      "proprietary": true,
-      "homepage": "https://venice.ai/lp/download",
-      "security_scan": {
-        "scanned_at": "2026-12-08T18:50:21Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "not_found",
-          "permalink": "https://www.virustotal.com/gui/file/75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6"
-        }
-      },
+      "version_code": 224,
+      "version_name": "1.17.24",
       "cert_sha256": [
         "bc1275ee9284a76d936782baaa8e8d6fd5c2a6ecbaef1d84a3a7222908975a5d"
       ],
