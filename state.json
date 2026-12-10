@@ -209,18 +209,18 @@
       "version_name": "2.00.3.169"
     },
     "com.chiller3.rsaf": {
-      "asset_name": "RSAF-4.21.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.21.apk",
+      "asset_name": "RSAF-4.22.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.22.apk",
       "author": "chenxiaolong",
       "cert_sha256": [
         "b2506499bea1c5a6e658f07be6773fe486999dc124204c6522af7407503ac9f9"
       ],
       "homepage": "https://github.com/chenxiaolong/RSAF",
-      "mirrored_at": "2026-12-09T11:44:24Z",
+      "mirrored_at": "2026-12-10T03:23:30Z",
       "name": "RSAF",
       "package": "com.chiller3.rsaf",
       "proprietary": false,
-      "published_at": "2026-12-09T02:49:46Z",
+      "published_at": "2026-12-10T00:54:06Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -228,28 +228,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-09T11:44:19Z",
+        "scanned_at": "2026-12-10T03:23:25Z",
         "virustotal": {
-          "checked_at": "2026-12-09T11:44:19Z",
+          "checked_at": "2026-12-10T03:23:25Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1796784686,
+          "last_analysis_date": 1796864124,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
+          "permalink": "https://www.virustotal.com/gui/file/65100306a1b4bef00dcf95ab5883e339bd7b0b89962d66a23f5becb97e0396ec",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 66
+          "undetected": 67
         }
       },
-      "sha256": "832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
-      "size": 74350759,
-      "upstream_asset": "RSAF-4.21-arm64-v8a-release.apk",
-      "upstream_ref": "github:474612429:853398397:832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
-      "upstream_tag": "v4.21",
-      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.21",
-      "version_code": 267522,
-      "version_name": "4.21"
+      "sha256": "65100306a1b4bef00dcf95ab5883e339bd7b0b89962d66a23f5becb97e0396ec",
+      "size": 73046575,
+      "upstream_asset": "RSAF-4.22-arm64-v8a-release.apk",
+      "upstream_ref": "github:476021788:858005144:65100306a1b4bef00dcf95ab5883e339bd7b0b89962d66a23f5becb97e0396ec",
+      "upstream_tag": "v4.22",
+      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.22",
+      "version_code": 267778,
+      "version_name": "4.22"
     },
     "com.foobnix.pro.pdf.reader": {
       "asset_name": "Librera-FD-10.2.31-fdroid.apk",
@@ -417,19 +417,19 @@
       "version_name": "1.7.1"
     },
     "com.whatsapp": {
-      "asset_name": "WhatsApp-2.26.48.75.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.48.75.apk",
+      "asset_name": "WhatsApp-2.26.48.79.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.48.79.apk",
       "author": "WhatsApp",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"
       ],
       "homepage": "https://www.whatsapp.com/android/",
-      "mirrored_at": "2026-12-08T02:22:14Z",
+      "mirrored_at": "2026-12-10T03:23:47Z",
       "name": "WhatsApp",
       "package": "com.whatsapp",
       "proprietary": true,
-      "published_at": "Mon, 07 Dec 2026 17:02:14 GMT",
+      "published_at": "Wed, 09 Dec 2026 20:31:45 GMT",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -440,28 +440,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-08T02:22:07Z",
+        "scanned_at": "2026-12-10T03:23:41Z",
         "virustotal": {
-          "checked_at": "2026-12-08T02:22:07Z",
+          "checked_at": "2026-12-10T03:23:41Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1796667599,
+          "last_analysis_date": 1796848985,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/8f3e9509a198e4a435a0ce8655a48bc8845cf870ff44254c1a829cef96aa260c",
+          "permalink": "https://www.virustotal.com/gui/file/e07730bcc673692ab602c7becedc405fdd7230c225d38be9a747e9414463c042",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 54
+          "undetected": 45
         }
       },
-      "sha256": "8f3e9509a198e4a435a0ce8655a48bc8845cf870ff44254c1a829cef96aa260c",
-      "size": 168748407,
+      "sha256": "e07730bcc673692ab602c7becedc405fdd7230c225d38be9a747e9414463c042",
+      "size": 168822249,
       "upstream_asset": "WhatsApp.apk",
-      "upstream_ref": "direct:|Mon, 07 Dec 2026 17:02:14 GMT|168748407",
+      "upstream_ref": "direct:|Wed, 09 Dec 2026 20:31:45 GMT|168822249",
       "upstream_tag": null,
       "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "version_code": 264807549,
-      "version_name": "2.26.48.75"
+      "version_code": 264807949,
+      "version_name": "2.26.48.79"
     },
     "de.seemoo.at_tracking_detection.release": {
       "asset_name": "AirGuard-3.1.3.apk",

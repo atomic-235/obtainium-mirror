@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:44:52Z",
+  "generated_at": "2026-12-10T03:23:49Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -47,44 +47,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/dev.imranr.obtainium/"
     },
     {
-      "name": "OSS Document Scanner",
-      "author": "ossappscollective",
-      "package": "com.akylas.documentscanner",
-      "version_name": "2.00.3.169",
-      "version_code": 169,
-      "sha256": "9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
-      "size": 13321270,
       "asset_name": "OSS-Document-Scanner-2.00.3.169.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.3.169.apk",
+      "author": "ossappscollective",
+      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
+      "mirrored_at": "2026-12-09T11:44:06Z",
+      "name": "OSS Document Scanner",
+      "package": "com.akylas.documentscanner",
+      "proprietary": false,
+      "published_at": "2026-12-08T21:48:16Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-09T11:44:02Z",
+        "virustotal": {
+          "checked_at": "2026-12-09T11:44:02Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796766912,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 61
+        }
+      },
+      "sha256": "9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
+      "size": 13321270,
+      "upstream_asset": "app-arm64-v8a-release.apk",
       "upstream_ref": "github:474378274:852445999:9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
       "upstream_tag": "com.akylas.documentscanner/android/github/2.00.3/169",
       "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.3/169",
-      "upstream_asset": "app-arm64-v8a-release.apk",
-      "published_at": "2026-12-08T21:48:16Z",
-      "mirrored_at": "2026-12-09T11:44:06Z",
-      "proprietary": false,
-      "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
-      "security_scan": {
-        "scanned_at": "2026-12-09T11:44:02Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 61,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796766912,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
-          "checked_at": "2026-12-09T11:44:02Z"
-        }
-      },
+      "version_code": 169,
+      "version_name": "2.00.3.169",
       "cert_sha256": [
         "0d10aa10e03a7e769722be4388be63bd157a7b7bf196fb3cebab8737f96ca871"
       ],
@@ -382,22 +382,22 @@
       "name": "RSAF",
       "author": "chenxiaolong",
       "package": "com.chiller3.rsaf",
-      "version_name": "4.21",
-      "version_code": 267522,
-      "sha256": "832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
-      "size": 74350759,
-      "asset_name": "RSAF-4.21.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.21.apk",
-      "upstream_ref": "github:474612429:853398397:832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
-      "upstream_tag": "v4.21",
-      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.21",
-      "upstream_asset": "RSAF-4.21-arm64-v8a-release.apk",
-      "published_at": "2026-12-09T02:49:46Z",
-      "mirrored_at": "2026-12-09T11:44:24Z",
+      "version_name": "4.22",
+      "version_code": 267778,
+      "sha256": "65100306a1b4bef00dcf95ab5883e339bd7b0b89962d66a23f5becb97e0396ec",
+      "size": 73046575,
+      "asset_name": "RSAF-4.22.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.22.apk",
+      "upstream_ref": "github:476021788:858005144:65100306a1b4bef00dcf95ab5883e339bd7b0b89962d66a23f5becb97e0396ec",
+      "upstream_tag": "v4.22",
+      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.22",
+      "upstream_asset": "RSAF-4.22-arm64-v8a-release.apk",
+      "published_at": "2026-12-10T00:54:06Z",
+      "mirrored_at": "2026-12-10T03:23:30Z",
       "proprietary": false,
       "homepage": "https://github.com/chenxiaolong/RSAF",
       "security_scan": {
-        "scanned_at": "2026-12-09T11:44:19Z",
+        "scanned_at": "2026-12-10T03:23:25Z",
         "apksigner": {
           "status": "verified",
           "schemes": [
@@ -408,13 +408,13 @@
           "status": "found",
           "malicious": 0,
           "suspicious": 0,
-          "undetected": 66,
+          "undetected": 67,
           "harmless": 0,
           "reputation": 0,
-          "last_analysis_date": 1796784686,
+          "last_analysis_date": 1796864124,
           "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/832547077909b392e7c491ff943758bd65dbb1ffd9a86e020f0400e0ad8b2d85",
-          "checked_at": "2026-12-09T11:44:19Z"
+          "permalink": "https://www.virustotal.com/gui/file/65100306a1b4bef00dcf95ab5883e339bd7b0b89962d66a23f5becb97e0396ec",
+          "checked_at": "2026-12-10T03:23:25Z"
         }
       },
       "cert_sha256": [
@@ -503,44 +503,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/me.proton.android.drive/"
     },
     {
-      "name": "Proton Mail",
-      "author": "ProtonMail",
-      "package": "ch.protonmail.android",
-      "version_name": "7.12.13",
-      "version_code": 19432,
-      "sha256": "dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
-      "size": 177700188,
       "asset_name": "Proton-Mail-7.12.13.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.13.apk",
+      "author": "ProtonMail",
+      "homepage": "https://github.com/ProtonMail/android-mail",
+      "mirrored_at": "2026-12-09T11:44:47Z",
+      "name": "Proton Mail",
+      "package": "ch.protonmail.android",
+      "proprietary": false,
+      "published_at": "2026-12-09T08:37:34Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v3 scheme (APK Signature Scheme v3): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-09T11:44:35Z",
+        "virustotal": {
+          "checked_at": "2026-12-09T11:44:35Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796648559,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 64
+        }
+      },
+      "sha256": "dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
+      "size": 177700188,
+      "upstream_asset": "ProtonMail-7.12.13_19432.apk",
       "upstream_ref": "github:474859190:854480593:dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
       "upstream_tag": "7.12.13(19432)",
       "upstream_url": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.13(19432)",
-      "upstream_asset": "ProtonMail-7.12.13_19432.apk",
-      "published_at": "2026-12-09T08:37:34Z",
-      "mirrored_at": "2026-12-09T11:44:47Z",
-      "proprietary": false,
-      "homepage": "https://github.com/ProtonMail/android-mail",
-      "security_scan": {
-        "scanned_at": "2026-12-09T11:44:35Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v3 scheme (APK Signature Scheme v3): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 64,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796648559,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
-          "checked_at": "2026-12-09T11:44:35Z"
-        }
-      },
+      "version_code": 19432,
+      "version_name": "7.12.13",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
@@ -621,47 +621,47 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/nodomain.freeyourgadget.gadgetbridge/"
     },
     {
-      "asset_name": "WhatsApp-2.26.48.75.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.48.75.apk",
-      "author": "WhatsApp",
-      "homepage": "https://www.whatsapp.com/android/",
-      "mirrored_at": "2026-12-08T02:22:14Z",
       "name": "WhatsApp",
+      "author": "WhatsApp",
       "package": "com.whatsapp",
+      "version_name": "2.26.48.79",
+      "version_code": 264807949,
+      "sha256": "e07730bcc673692ab602c7becedc405fdd7230c225d38be9a747e9414463c042",
+      "size": 168822249,
+      "asset_name": "WhatsApp-2.26.48.79.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.48.79.apk",
+      "upstream_ref": "direct:|Wed, 09 Dec 2026 20:31:45 GMT|168822249",
+      "upstream_tag": null,
+      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
+      "upstream_asset": "WhatsApp.apk",
+      "published_at": "Wed, 09 Dec 2026 20:31:45 GMT",
+      "mirrored_at": "2026-12-10T03:23:47Z",
       "proprietary": true,
-      "published_at": "Mon, 07 Dec 2026 17:02:14 GMT",
+      "homepage": "https://www.whatsapp.com/android/",
       "security_scan": {
+        "scanned_at": "2026-12-10T03:23:41Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true",
             "Verified using v3.1 scheme (APK Signature Scheme v3.1): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-12-08T02:22:07Z",
         "virustotal": {
-          "checked_at": "2026-12-08T02:22:07Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1796667599,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/8f3e9509a198e4a435a0ce8655a48bc8845cf870ff44254c1a829cef96aa260c",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 54
+          "undetected": 45,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1796848985,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/e07730bcc673692ab602c7becedc405fdd7230c225d38be9a747e9414463c042",
+          "checked_at": "2026-12-10T03:23:41Z"
         }
       },
-      "sha256": "8f3e9509a198e4a435a0ce8655a48bc8845cf870ff44254c1a829cef96aa260c",
-      "size": 168748407,
-      "upstream_asset": "WhatsApp.apk",
-      "upstream_ref": "direct:|Mon, 07 Dec 2026 17:02:14 GMT|168748407",
-      "upstream_tag": null,
-      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "version_code": 264807549,
-      "version_name": "2.26.48.75",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"
