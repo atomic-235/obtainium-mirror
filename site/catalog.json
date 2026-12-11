@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:12:18Z",
+  "generated_at": "2026-12-11T15:27:05Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -343,36 +343,36 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/org.schabi.newpipe/"
     },
     {
-      "name": "Librera FD",
-      "author": "foobnix",
-      "package": "com.foobnix.pro.pdf.reader",
-      "version_name": "10.2.36-fdroid",
-      "version_code": 7847,
-      "sha256": "c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
-      "size": 128429979,
       "asset_name": "Librera-FD-10.2.36-fdroid.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.2.36-fdroid.apk",
+      "author": "foobnix",
+      "homepage": "https://github.com/foobnix/LibreraReader",
+      "mirrored_at": "2026-12-10T23:12:00Z",
+      "name": "Librera FD",
+      "package": "com.foobnix.pro.pdf.reader",
+      "proprietary": false,
+      "published_at": "2026-12-10T20:05:00Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-10T23:11:50Z",
+        "virustotal": {
+          "permalink": "https://www.virustotal.com/gui/file/c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
+          "status": "not_found"
+        }
+      },
+      "sha256": "c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
+      "size": 128429979,
+      "upstream_asset": "Librera.Fdroid-10.2.36-mupdf-uni.apk",
       "upstream_ref": "github:477250089:862100463:c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
       "upstream_tag": "10.2.36",
       "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.2.36",
-      "upstream_asset": "Librera.Fdroid-10.2.36-mupdf-uni.apk",
-      "published_at": "2026-12-10T20:05:00Z",
-      "mirrored_at": "2026-12-10T23:12:00Z",
-      "proprietary": false,
-      "homepage": "https://github.com/foobnix/LibreraReader",
-      "security_scan": {
-        "scanned_at": "2026-12-10T23:11:50Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "not_found",
-          "permalink": "https://www.virustotal.com/gui/file/c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf"
-        }
-      },
+      "version_code": 7847,
+      "version_name": "10.2.36-fdroid",
       "cert_sha256": [
         "cdf4e1c31c41a55ed72896bf443ce56d50fb34bb933e3189b3ddc2609c90d8f9"
       ],
@@ -621,47 +621,47 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/nodomain.freeyourgadget.gadgetbridge/"
     },
     {
-      "name": "WhatsApp",
-      "author": "WhatsApp",
-      "package": "com.whatsapp",
-      "version_name": "2.26.49.70",
-      "version_code": 264907049,
-      "sha256": "a5b7cc3a22475f1a40b8b32cf662e955c648f91269af59bd7ccd1fc6b2300daa",
-      "size": 174388102,
       "asset_name": "WhatsApp-2.26.49.70.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.49.70.apk",
-      "upstream_ref": "direct:|Thu, 10 Dec 2026 09:46:47 GMT|174388102",
-      "upstream_tag": null,
-      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "upstream_asset": "WhatsApp.apk",
-      "published_at": "Thu, 10 Dec 2026 09:46:47 GMT",
-      "mirrored_at": "2026-12-10T23:12:15Z",
-      "proprietary": true,
+      "author": "WhatsApp",
       "homepage": "https://www.whatsapp.com/android/",
+      "mirrored_at": "2026-12-10T23:12:15Z",
+      "name": "WhatsApp",
+      "package": "com.whatsapp",
+      "proprietary": true,
+      "published_at": "Thu, 10 Dec 2026 09:46:47 GMT",
       "security_scan": {
-        "scanned_at": "2026-12-10T23:12:07Z",
         "apksigner": {
-          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true",
             "Verified using v3.1 scheme (APK Signature Scheme v3.1): true"
-          ]
+          ],
+          "status": "verified"
         },
+        "scanned_at": "2026-12-10T23:12:07Z",
         "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 47,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1796929290,
+          "checked_at": "2026-12-10T23:12:07Z",
           "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1796929290,
+          "malicious": 0,
           "permalink": "https://www.virustotal.com/gui/file/a5b7cc3a22475f1a40b8b32cf662e955c648f91269af59bd7ccd1fc6b2300daa",
-          "checked_at": "2026-12-10T23:12:07Z"
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 47
         }
       },
+      "sha256": "a5b7cc3a22475f1a40b8b32cf662e955c648f91269af59bd7ccd1fc6b2300daa",
+      "size": 174388102,
+      "upstream_asset": "WhatsApp.apk",
+      "upstream_ref": "direct:|Thu, 10 Dec 2026 09:46:47 GMT|174388102",
+      "upstream_tag": null,
+      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
+      "version_code": 264907049,
+      "version_name": "2.26.49.70",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"
