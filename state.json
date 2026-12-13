@@ -330,18 +330,18 @@
       "version_name": "2.8.5 (29323272) fdroid"
     },
     "com.kunzisoft.keepass.libre": {
-      "asset_name": "KeePassDX-4.6.1.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.1.apk",
+      "asset_name": "KeePassDX-4.6.2.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.2.apk",
       "author": "Kunzisoft",
       "cert_sha256": [
         "7d55b8af210381aabf960f07e17cf7857b6d2a642ca2da6bf0bdf1b200362f04"
       ],
       "homepage": "https://github.com/Kunzisoft/KeePassDX",
-      "mirrored_at": "2026-12-13T04:43:19Z",
+      "mirrored_at": "2026-12-13T21:58:57Z",
       "name": "KeePassDX",
       "package": "com.kunzisoft.keepass.libre",
       "proprietary": false,
-      "published_at": "2026-12-12T18:13:29Z",
+      "published_at": "2026-12-13T12:18:24Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -350,28 +350,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-13T04:43:16Z",
+        "scanned_at": "2026-12-13T21:58:54Z",
         "virustotal": {
-          "checked_at": "2026-12-13T04:43:16Z",
+          "checked_at": "2026-12-13T21:58:54Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1797115200,
+          "last_analysis_date": 1797183328,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
+          "permalink": "https://www.virustotal.com/gui/file/cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 65
+          "undetected": 47
         }
       },
-      "sha256": "13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
-      "size": 16359071,
-      "upstream_asset": "KeePassDX-4.6.1-libre.apk",
-      "upstream_ref": "github:479709030:871213329:13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
-      "upstream_tag": "4.6.1",
-      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.1",
-      "version_code": 46100,
-      "version_name": "4.6.1"
+      "sha256": "cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
+      "size": 16359011,
+      "upstream_asset": "KeePassDX-4.6.2-libre.apk",
+      "upstream_ref": "github:480375582:874480891:cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
+      "upstream_tag": "4.6.2",
+      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.2",
+      "version_code": 46200,
+      "version_name": "4.6.2"
     },
     "com.openappslabs.coffee": {
       "asset_name": "Coffee-1.7.1.apk",

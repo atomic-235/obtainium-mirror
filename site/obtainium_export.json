@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-13T04:43:24Z",
+  "exportedAt": "2026-12-13T21:59:04Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -112,8 +112,8 @@
       "author": "Kunzisoft",
       "name": "KeePassDX",
       "installedVersion": null,
-      "latestVersion": "4.6.1",
-      "apkUrls": "[[\"KeePassDX-4.6.1.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.1.apk\"]]",
+      "latestVersion": "4.6.2",
+      "apkUrls": "[[\"KeePassDX-4.6.2.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.2.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -123,11 +123,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.1",
+      "releaseUrl": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.2",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 16359071
+      "apkSizeBytes": 16359011
     },
     {
       "id": "com.openappslabs.coffee",

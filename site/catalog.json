@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:43:24Z",
+  "generated_at": "2026-12-13T21:59:04Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -175,22 +175,22 @@
       "name": "KeePassDX",
       "author": "Kunzisoft",
       "package": "com.kunzisoft.keepass.libre",
-      "version_name": "4.6.1",
-      "version_code": 46100,
-      "sha256": "13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
-      "size": 16359071,
-      "asset_name": "KeePassDX-4.6.1.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.1.apk",
-      "upstream_ref": "github:479709030:871213329:13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
-      "upstream_tag": "4.6.1",
-      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.1",
-      "upstream_asset": "KeePassDX-4.6.1-libre.apk",
-      "published_at": "2026-12-12T18:13:29Z",
-      "mirrored_at": "2026-12-13T04:43:19Z",
+      "version_name": "4.6.2",
+      "version_code": 46200,
+      "sha256": "cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
+      "size": 16359011,
+      "asset_name": "KeePassDX-4.6.2.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.2.apk",
+      "upstream_ref": "github:480375582:874480891:cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
+      "upstream_tag": "4.6.2",
+      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.2",
+      "upstream_asset": "KeePassDX-4.6.2-libre.apk",
+      "published_at": "2026-12-13T12:18:24Z",
+      "mirrored_at": "2026-12-13T21:58:57Z",
       "proprietary": false,
       "homepage": "https://github.com/Kunzisoft/KeePassDX",
       "security_scan": {
-        "scanned_at": "2026-12-13T04:43:16Z",
+        "scanned_at": "2026-12-13T21:58:54Z",
         "apksigner": {
           "status": "verified",
           "schemes": [
@@ -202,13 +202,13 @@
           "status": "found",
           "malicious": 0,
           "suspicious": 0,
-          "undetected": 65,
+          "undetected": 47,
           "harmless": 0,
           "reputation": 0,
-          "last_analysis_date": 1797115200,
+          "last_analysis_date": 1797183328,
           "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/13133fc5691296ad214f8bc632056135e5689d8a214dbab7ab8010102326f62b",
-          "checked_at": "2026-12-13T04:43:16Z"
+          "permalink": "https://www.virustotal.com/gui/file/cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
+          "checked_at": "2026-12-13T21:58:54Z"
         }
       },
       "cert_sha256": [
