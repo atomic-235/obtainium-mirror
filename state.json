@@ -87,18 +87,18 @@
       "version_name": "7.12.13"
     },
     "ch.protonvpn.android.reproducible": {
-      "asset_name": "Proton-VPN-5.22.3.0.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-VPN-5.22.3.0.apk",
+      "asset_name": "Proton-VPN-5.22.38.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-VPN-5.22.38.0.apk",
       "author": "ProtonVPN",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
       "homepage": "https://github.com/ProtonVPN/android-app",
-      "mirrored_at": "2026-12-03T07:54:42Z",
+      "mirrored_at": "2026-12-15T14:13:51Z",
       "name": "Proton VPN",
       "package": "ch.protonvpn.android.reproducible",
       "proprietary": false,
-      "published_at": "2026-12-02T08:51:43Z",
+      "published_at": "2026-12-15T09:14:17Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -107,28 +107,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-03T07:54:39Z",
+        "scanned_at": "2026-12-15T14:13:46Z",
         "virustotal": {
-          "checked_at": "2026-12-03T07:54:39Z",
+          "checked_at": "2026-12-15T14:13:46Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1796204117,
+          "last_analysis_date": 1797327089,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/a5f61fdb1152f4faf9a83c40c7cd6b0235d31a274b87c6a1c633d52c6dca1c83",
+          "permalink": "https://www.virustotal.com/gui/file/e42af3baa177bb2b08edd705d52097c43c90a8f6ed60a5871bcb7d6ce595e50a",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 63
+          "undetected": 65
         }
       },
-      "sha256": "a5f61fdb1152f4faf9a83c40c7cd6b0235d31a274b87c6a1c633d52c6dca1c83",
-      "size": 59693439,
-      "upstream_asset": "ProtonVPN-5.22.3.0.605220300.-production-vanilla-openSource-release-fdroid.apk",
-      "upstream_ref": "github:466030080:821402871:a5f61fdb1152f4faf9a83c40c7cd6b0235d31a274b87c6a1c633d52c6dca1c83",
-      "upstream_tag": "5.22.3.0",
-      "upstream_url": "https://github.com/ProtonVPN/android-app/releases/tag/5.22.3.0",
-      "version_code": 605220300,
-      "version_name": "5.22.3.0"
+      "sha256": "e42af3baa177bb2b08edd705d52097c43c90a8f6ed60a5871bcb7d6ce595e50a",
+      "size": 60055302,
+      "upstream_asset": "ProtonVPN-5.22.38.0.605223800.-production-vanilla-openSource-release-fdroid.apk",
+      "upstream_ref": "github:482939224:884279578:e42af3baa177bb2b08edd705d52097c43c90a8f6ed60a5871bcb7d6ce595e50a",
+      "upstream_tag": "5.22.38.0",
+      "upstream_url": "https://github.com/ProtonVPN/android-app/releases/tag/5.22.38.0",
+      "version_code": 605223800,
+      "version_name": "5.22.38.0"
     },
     "com.ai.venice": {
       "asset_name": "Venice-AI-1.17.24.apk",
@@ -417,19 +417,19 @@
       "version_name": "1.7.1"
     },
     "com.whatsapp": {
-      "asset_name": "WhatsApp-2.26.49.75.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.49.75.apk",
+      "asset_name": "WhatsApp-2.26.49.81.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.49.81.apk",
       "author": "WhatsApp",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"
       ],
       "homepage": "https://www.whatsapp.com/android/",
-      "mirrored_at": "2026-12-12T09:47:38Z",
+      "mirrored_at": "2026-12-15T14:13:39Z",
       "name": "WhatsApp",
       "package": "com.whatsapp",
       "proprietary": true,
-      "published_at": "Fri, 11 Dec 2026 17:14:31 GMT",
+      "published_at": "Mon, 14 Dec 2026 15:31:40 GMT",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -440,28 +440,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-12T09:47:30Z",
+        "scanned_at": "2026-12-15T14:13:30Z",
         "virustotal": {
-          "checked_at": "2026-12-12T09:47:30Z",
+          "checked_at": "2026-12-15T14:13:30Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1797024263,
+          "last_analysis_date": 1797263561,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/746867528554699d6f5ae39f3c7444d980ea1361c1ed6f050705bfd6f6114643",
+          "permalink": "https://www.virustotal.com/gui/file/e94c6984e76cae8fddcd4e30fa3ecc25aec7734a7ac5df186f4fdc9e9c3df9f3",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 54
+          "undetected": 55
         }
       },
-      "sha256": "746867528554699d6f5ae39f3c7444d980ea1361c1ed6f050705bfd6f6114643",
-      "size": 174638550,
+      "sha256": "e94c6984e76cae8fddcd4e30fa3ecc25aec7734a7ac5df186f4fdc9e9c3df9f3",
+      "size": 175188041,
       "upstream_asset": "WhatsApp.apk",
-      "upstream_ref": "direct:|Fri, 11 Dec 2026 17:14:31 GMT|174638550",
+      "upstream_ref": "direct:|Mon, 14 Dec 2026 15:31:40 GMT|175188041",
       "upstream_tag": null,
       "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "version_code": 264907516,
-      "version_name": "2.26.49.75"
+      "version_code": 264908149,
+      "version_name": "2.26.49.81"
     },
     "de.seemoo.at_tracking_detection.release": {
       "asset_name": "AirGuard-3.1.3.apk",
@@ -499,18 +499,18 @@
       "version_name": "3.1.3"
     },
     "dev.chungjungsoo.gptmobile": {
-      "asset_name": "GPTMobile-0.9.1.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/GPTMobile-0.9.1.apk",
+      "asset_name": "GPTMobile-0.10.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/GPTMobile-0.10.0.apk",
       "author": "Taewan-P",
       "cert_sha256": [
         "ad787e4bf867c4ae4bbb7ce6db6a4d1e72539dc7f2930e3c5ab51e13c3312e0d"
       ],
       "homepage": "https://github.com/Taewan-P/gpt_mobile",
-      "mirrored_at": "2026-11-08T16:12:51Z",
+      "mirrored_at": "2026-12-15T14:13:01Z",
       "name": "GPTMobile",
       "package": "dev.chungjungsoo.gptmobile",
       "proprietary": false,
-      "published_at": "2026-09-28T18:18:52Z",
+      "published_at": "2026-12-15T13:59:14Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -518,20 +518,20 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-11-08T16:12:48Z",
+        "scanned_at": "2026-12-15T14:12:57Z",
         "virustotal": {
-          "reason": "VT_API_KEY not set",
-          "status": "skipped"
+          "permalink": "https://www.virustotal.com/gui/file/267095d3f00d2554e27124ed1027340cff83c732c5f0f642b7b5b02136b14ebf",
+          "status": "not_found"
         }
       },
-      "sha256": "ac18347c2dd58c256026ebc3e6bddc092cc71f68dc04b582f105c548c3e0f2aa",
-      "size": 61788137,
-      "upstream_asset": "GPTMobile-v0.9.1.apk",
-      "upstream_ref": "github:398507237:596106611:ac18347c2dd58c256026ebc3e6bddc092cc71f68dc04b582f105c548c3e0f2aa",
-      "upstream_tag": "v0.9.1",
-      "upstream_url": "https://github.com/Taewan-P/gpt_mobile/releases/tag/v0.9.1",
-      "version_code": 25,
-      "version_name": "0.9.1"
+      "sha256": "267095d3f00d2554e27124ed1027340cff83c732c5f0f642b7b5b02136b14ebf",
+      "size": 29342215,
+      "upstream_asset": "GPTMobile-v0.10.0.apk",
+      "upstream_ref": "github:483316467:885435730:267095d3f00d2554e27124ed1027340cff83c732c5f0f642b7b5b02136b14ebf",
+      "upstream_tag": "v0.10.0",
+      "upstream_url": "https://github.com/Taewan-P/gpt_mobile/releases/tag/v0.10.0",
+      "version_code": 26,
+      "version_name": "0.10.0"
     },
     "dev.imranr.obtainium": {
       "asset_name": "Obtainium-1.7.5.apk",
