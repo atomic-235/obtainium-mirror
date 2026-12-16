@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-16T08:44:26Z",
+  "exportedAt": "2026-12-16T13:30:46Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -250,8 +250,8 @@
       "author": "seemoo-lab",
       "name": "AirGuard",
       "installedVersion": null,
-      "latestVersion": "3.1.3",
-      "apkUrls": "[[\"AirGuard-3.1.3.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/AirGuard-3.1.3.apk\"]]",
+      "latestVersion": "3.1.4",
+      "apkUrls": "[[\"AirGuard-3.1.4.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/AirGuard-3.1.4.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -261,11 +261,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/seemoo-lab/AirGuard/releases/tag/3.1.3",
+      "releaseUrl": "https://github.com/seemoo-lab/AirGuard/releases/tag/3.1.4",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 9196952
+      "apkSizeBytes": 9204640
     },
     {
       "id": "me.proton.android.drive",

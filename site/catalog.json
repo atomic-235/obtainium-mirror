@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:44:26Z",
+  "generated_at": "2026-12-16T13:30:47Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -423,36 +423,46 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.chiller3.rsaf/"
     },
     {
-      "asset_name": "AirGuard-3.1.3.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/AirGuard-3.1.3.apk",
-      "author": "seemoo-lab",
-      "homepage": "https://github.com/seemoo-lab/AirGuard",
-      "mirrored_at": "2026-11-08T16:13:11Z",
       "name": "AirGuard",
+      "author": "seemoo-lab",
       "package": "de.seemoo.at_tracking_detection.release",
+      "version_name": "3.1.4",
+      "version_code": 70,
+      "sha256": "67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
+      "size": 9204640,
+      "asset_name": "AirGuard-3.1.4.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/AirGuard-3.1.4.apk",
+      "upstream_ref": "github:472572292:846381887:67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
+      "upstream_tag": "3.1.4",
+      "upstream_url": "https://github.com/seemoo-lab/AirGuard/releases/tag/3.1.4",
+      "upstream_asset": "AirGuard.3.1.4.Github.apk",
+      "published_at": "2026-12-14T16:20:13Z",
+      "mirrored_at": "2026-12-16T13:30:42Z",
       "proprietary": false,
-      "published_at": "2026-09-28T11:27:21Z",
+      "homepage": "https://github.com/seemoo-lab/AirGuard",
       "security_scan": {
+        "scanned_at": "2026-12-16T13:30:40Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-11-08T16:13:08Z",
         "virustotal": {
-          "reason": "VT_API_KEY not set",
-          "status": "skipped"
+          "status": "found",
+          "malicious": 1,
+          "suspicious": 0,
+          "undetected": 66,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1797295929,
+          "detections": [
+            "BitDefenderFalx: Android.Riskware.Repack.rMWMP"
+          ],
+          "permalink": "https://www.virustotal.com/gui/file/67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
+          "checked_at": "2026-12-16T13:30:40Z"
         }
       },
-      "sha256": "6fd3e5d1c3c1255f44ac29ed27e50fba760180dcdc4f452d7560c1e28ca12a93",
-      "size": 9196952,
-      "upstream_asset": "AirGuard.3.1.3.Github.apk",
-      "upstream_ref": "github:398175083:595217193:6fd3e5d1c3c1255f44ac29ed27e50fba760180dcdc4f452d7560c1e28ca12a93",
-      "upstream_tag": "3.1.3",
-      "upstream_url": "https://github.com/seemoo-lab/AirGuard/releases/tag/3.1.3",
-      "version_code": 69,
-      "version_name": "3.1.3",
       "cert_sha256": [
         "98b9e18918dbbbbb8381dcf359f447372de706fd9487396d1ef38f2039304148"
       ],
@@ -547,44 +557,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/ch.protonmail.android/"
     },
     {
-      "name": "Venice AI",
-      "author": "venice.ai",
-      "package": "com.ai.venice",
-      "version_name": "1.17.25",
-      "version_code": 226,
-      "sha256": "d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
-      "size": 228897417,
       "asset_name": "Venice-AI-1.17.25.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.25.apk",
+      "author": "venice.ai",
+      "homepage": "https://venice.ai/lp/download",
+      "mirrored_at": "2026-12-16T08:44:22Z",
+      "name": "Venice AI",
+      "package": "com.ai.venice",
+      "proprietary": true,
+      "published_at": "2026-12-15T22:37:14Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-16T08:44:08Z",
+        "virustotal": {
+          "checked_at": "2026-12-16T08:44:08Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1797383443,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 63
+        }
+      },
+      "sha256": "d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
+      "size": 228897417,
+      "upstream_asset": "venice.apk",
       "upstream_ref": "github:483983889:887482051:d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
       "upstream_tag": "v1.17.25-199af428-2fd2-4427-9f2a-aa2d38207295",
       "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.25-199af428-2fd2-4427-9f2a-aa2d38207295",
-      "upstream_asset": "venice.apk",
-      "published_at": "2026-12-15T22:37:14Z",
-      "mirrored_at": "2026-12-16T08:44:22Z",
-      "proprietary": true,
-      "homepage": "https://venice.ai/lp/download",
-      "security_scan": {
-        "scanned_at": "2026-12-16T08:44:08Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 63,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1797383443,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
-          "checked_at": "2026-12-16T08:44:08Z"
-        }
-      },
+      "version_code": 226,
+      "version_name": "1.17.25",
       "cert_sha256": [
         "bc1275ee9284a76d936782baaa8e8d6fd5c2a6ecbaef1d84a3a7222908975a5d"
       ],
