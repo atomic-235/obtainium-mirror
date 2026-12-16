@@ -260,18 +260,18 @@
       "version_name": "4.23"
     },
     "com.foobnix.pro.pdf.reader": {
-      "asset_name": "Librera-FD-10.2.36-fdroid.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.2.36-fdroid.apk",
+      "asset_name": "Librera-FD-10.3.1-fdroid.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.3.1-fdroid.apk",
       "author": "foobnix",
       "cert_sha256": [
         "cdf4e1c31c41a55ed72896bf443ce56d50fb34bb933e3189b3ddc2609c90d8f9"
       ],
       "homepage": "https://github.com/foobnix/LibreraReader",
-      "mirrored_at": "2026-12-10T23:12:00Z",
+      "mirrored_at": "2026-12-16T21:15:55Z",
       "name": "Librera FD",
       "package": "com.foobnix.pro.pdf.reader",
       "proprietary": false,
-      "published_at": "2026-12-10T20:05:00Z",
+      "published_at": "2026-12-16T19:26:15Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -279,20 +279,20 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-10T23:11:50Z",
+        "scanned_at": "2026-12-16T21:15:48Z",
         "virustotal": {
-          "permalink": "https://www.virustotal.com/gui/file/c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
+          "permalink": "https://www.virustotal.com/gui/file/0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
           "status": "not_found"
         }
       },
-      "sha256": "c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
-      "size": 128429979,
-      "upstream_asset": "Librera.Fdroid-10.2.36-mupdf-uni.apk",
-      "upstream_ref": "github:477250089:862100463:c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
-      "upstream_tag": "10.2.36",
-      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.2.36",
-      "version_code": 7847,
-      "version_name": "10.2.36-fdroid"
+      "sha256": "0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
+      "size": 128481428,
+      "upstream_asset": "Librera.Fdroid-10.3.1-mupdf-uni.apk",
+      "upstream_ref": "github:485341305:892068650:0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
+      "upstream_tag": "10.3.1",
+      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.3.1",
+      "version_code": 7911,
+      "version_name": "10.3.1-fdroid"
     },
     "com.geeksville.mesh": {
       "asset_name": "Meshtastic-2.8.5-29323272-fdroid.apk",

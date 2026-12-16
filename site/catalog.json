@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:30:47Z",
+  "generated_at": "2026-12-16T21:15:59Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -343,36 +343,36 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/org.schabi.newpipe/"
     },
     {
-      "asset_name": "Librera-FD-10.2.36-fdroid.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.2.36-fdroid.apk",
-      "author": "foobnix",
-      "homepage": "https://github.com/foobnix/LibreraReader",
-      "mirrored_at": "2026-12-10T23:12:00Z",
       "name": "Librera FD",
+      "author": "foobnix",
       "package": "com.foobnix.pro.pdf.reader",
+      "version_name": "10.3.1-fdroid",
+      "version_code": 7911,
+      "sha256": "0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
+      "size": 128481428,
+      "asset_name": "Librera-FD-10.3.1-fdroid.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.3.1-fdroid.apk",
+      "upstream_ref": "github:485341305:892068650:0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
+      "upstream_tag": "10.3.1",
+      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.3.1",
+      "upstream_asset": "Librera.Fdroid-10.3.1-mupdf-uni.apk",
+      "published_at": "2026-12-16T19:26:15Z",
+      "mirrored_at": "2026-12-16T21:15:55Z",
       "proprietary": false,
-      "published_at": "2026-12-10T20:05:00Z",
+      "homepage": "https://github.com/foobnix/LibreraReader",
       "security_scan": {
+        "scanned_at": "2026-12-16T21:15:48Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-12-10T23:11:50Z",
         "virustotal": {
-          "permalink": "https://www.virustotal.com/gui/file/c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
-          "status": "not_found"
+          "status": "not_found",
+          "permalink": "https://www.virustotal.com/gui/file/0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28"
         }
       },
-      "sha256": "c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
-      "size": 128429979,
-      "upstream_asset": "Librera.Fdroid-10.2.36-mupdf-uni.apk",
-      "upstream_ref": "github:477250089:862100463:c02ff44e1b70f9e172b1eb8ae706709dfa9d220e44cc860328ddd7dc3faa3adf",
-      "upstream_tag": "10.2.36",
-      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.2.36",
-      "version_code": 7847,
-      "version_name": "10.2.36-fdroid",
       "cert_sha256": [
         "cdf4e1c31c41a55ed72896bf443ce56d50fb34bb933e3189b3ddc2609c90d8f9"
       ],
@@ -423,46 +423,46 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.chiller3.rsaf/"
     },
     {
-      "name": "AirGuard",
-      "author": "seemoo-lab",
-      "package": "de.seemoo.at_tracking_detection.release",
-      "version_name": "3.1.4",
-      "version_code": 70,
-      "sha256": "67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
-      "size": 9204640,
       "asset_name": "AirGuard-3.1.4.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/AirGuard-3.1.4.apk",
-      "upstream_ref": "github:472572292:846381887:67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
-      "upstream_tag": "3.1.4",
-      "upstream_url": "https://github.com/seemoo-lab/AirGuard/releases/tag/3.1.4",
-      "upstream_asset": "AirGuard.3.1.4.Github.apk",
-      "published_at": "2026-12-14T16:20:13Z",
-      "mirrored_at": "2026-12-16T13:30:42Z",
-      "proprietary": false,
+      "author": "seemoo-lab",
       "homepage": "https://github.com/seemoo-lab/AirGuard",
+      "mirrored_at": "2026-12-16T13:30:42Z",
+      "name": "AirGuard",
+      "package": "de.seemoo.at_tracking_detection.release",
+      "proprietary": false,
+      "published_at": "2026-12-14T16:20:13Z",
       "security_scan": {
-        "scanned_at": "2026-12-16T13:30:40Z",
         "apksigner": {
-          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
+          ],
+          "status": "verified"
         },
+        "scanned_at": "2026-12-16T13:30:40Z",
         "virustotal": {
-          "status": "found",
-          "malicious": 1,
-          "suspicious": 0,
-          "undetected": 66,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1797295929,
+          "checked_at": "2026-12-16T13:30:40Z",
           "detections": [
             "BitDefenderFalx: Android.Riskware.Repack.rMWMP"
           ],
+          "harmless": 0,
+          "last_analysis_date": 1797295929,
+          "malicious": 1,
           "permalink": "https://www.virustotal.com/gui/file/67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
-          "checked_at": "2026-12-16T13:30:40Z"
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 66
         }
       },
+      "sha256": "67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
+      "size": 9204640,
+      "upstream_asset": "AirGuard.3.1.4.Github.apk",
+      "upstream_ref": "github:472572292:846381887:67b027933ccb7246eb756bb4cd7908a77483f532c3d41b2afc88a3baa20399de",
+      "upstream_tag": "3.1.4",
+      "upstream_url": "https://github.com/seemoo-lab/AirGuard/releases/tag/3.1.4",
+      "version_code": 70,
+      "version_name": "3.1.4",
       "cert_sha256": [
         "98b9e18918dbbbbb8381dcf359f447372de706fd9487396d1ef38f2039304148"
       ],
