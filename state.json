@@ -131,18 +131,18 @@
       "version_name": "5.22.38.0"
     },
     "com.ai.venice": {
-      "asset_name": "Venice-AI-1.17.24.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.24.apk",
+      "asset_name": "Venice-AI-1.17.25.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.25.apk",
       "author": "venice.ai",
       "cert_sha256": [
         "bc1275ee9284a76d936782baaa8e8d6fd5c2a6ecbaef1d84a3a7222908975a5d"
       ],
       "homepage": "https://venice.ai/lp/download",
-      "mirrored_at": "2026-12-08T18:50:33Z",
+      "mirrored_at": "2026-12-16T08:44:22Z",
       "name": "Venice AI",
       "package": "com.ai.venice",
       "proprietary": true,
-      "published_at": "2026-12-08T17:19:48Z",
+      "published_at": "2026-12-15T22:37:14Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -150,20 +150,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-08T18:50:21Z",
+        "scanned_at": "2026-12-16T08:44:08Z",
         "virustotal": {
-          "permalink": "https://www.virustotal.com/gui/file/75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
-          "status": "not_found"
+          "checked_at": "2026-12-16T08:44:08Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1797383443,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 63
         }
       },
-      "sha256": "75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
-      "size": 228016756,
+      "sha256": "d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
+      "size": 228897417,
       "upstream_asset": "venice.apk",
-      "upstream_ref": "github:474077998:851476193:75ff8b674cff3405a70e1296f72ba5d85809c48e99f448be5a959aa3401b94a6",
-      "upstream_tag": "v1.17.24-fb3d1c1a-c272-487d-9570-be9d44d43cf8",
-      "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.24-fb3d1c1a-c272-487d-9570-be9d44d43cf8",
-      "version_code": 224,
-      "version_name": "1.17.24"
+      "upstream_ref": "github:483983889:887482051:d21c9f52e340075520182d3e8e9e1d6fb756ef68c0fdb1b8bf6128883113f645",
+      "upstream_tag": "v1.17.25-199af428-2fd2-4427-9f2a-aa2d38207295",
+      "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.25-199af428-2fd2-4427-9f2a-aa2d38207295",
+      "version_code": 226,
+      "version_name": "1.17.25"
     },
     "com.akylas.documentscanner": {
       "asset_name": "OSS-Document-Scanner-2.00.3.169.apk",
