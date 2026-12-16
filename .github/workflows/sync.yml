@@ -17,6 +17,7 @@ on:
       - scripts/**
       - tests/**
       - .github/workflows/sync.yml
+      - security_allowlist.json
       - pyproject.toml
       - uv.lock
 
