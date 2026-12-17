@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:31:57Z",
+  "generated_at": "2026-12-17T22:17:47Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.5.apk",
@@ -469,88 +469,88 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/de.seemoo.at_tracking_detection.release/"
     },
     {
-      "name": "Proton Drive",
-      "author": "ProtonDriveApps",
-      "package": "me.proton.android.drive",
-      "version_name": "3.5.0",
-      "version_code": 50521,
-      "sha256": "83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
-      "size": 223467909,
       "asset_name": "Proton-Drive-3.5.0.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.5.0.apk",
+      "author": "ProtonDriveApps",
+      "homepage": "https://github.com/ProtonDriveApps/android-drive",
+      "mirrored_at": "2026-12-17T13:31:40Z",
+      "name": "Proton Drive",
+      "package": "me.proton.android.drive",
+      "proprietary": false,
+      "published_at": "2026-12-17T09:26:39Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v3 scheme (APK Signature Scheme v3): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-17T13:31:04Z",
+        "virustotal": {
+          "checked_at": "2026-12-17T13:31:04Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1797498166,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 57
+        }
+      },
+      "sha256": "83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
+      "size": 223467909,
+      "upstream_asset": "ProtonDrive-3.5.0.5052.apk",
       "upstream_ref": "github:486111135:895021383:83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
       "upstream_tag": "3.5.0",
       "upstream_url": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.5.0",
-      "upstream_asset": "ProtonDrive-3.5.0.5052.apk",
-      "published_at": "2026-12-17T09:26:39Z",
-      "mirrored_at": "2026-12-17T13:31:40Z",
-      "proprietary": false,
-      "homepage": "https://github.com/ProtonDriveApps/android-drive",
-      "security_scan": {
-        "scanned_at": "2026-12-17T13:31:04Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v3 scheme (APK Signature Scheme v3): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 57,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1797498166,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
-          "checked_at": "2026-12-17T13:31:04Z"
-        }
-      },
+      "version_code": 50521,
+      "version_name": "3.5.0",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/me.proton.android.drive/"
     },
     {
-      "name": "Proton Mail",
-      "author": "ProtonMail",
-      "package": "ch.protonmail.android",
-      "version_name": "7.12.14",
-      "version_code": 19532,
-      "sha256": "600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
-      "size": 177962332,
       "asset_name": "Proton-Mail-7.12.14.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.14.apk",
+      "author": "ProtonMail",
+      "homepage": "https://github.com/ProtonMail/android-mail",
+      "mirrored_at": "2026-12-17T13:31:53Z",
+      "name": "Proton Mail",
+      "package": "ch.protonmail.android",
+      "proprietary": false,
+      "published_at": "2026-12-17T13:25:59Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v3 scheme (APK Signature Scheme v3): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-17T13:31:43Z",
+        "virustotal": {
+          "checked_at": "2026-12-17T13:31:43Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1797148215,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 66
+        }
+      },
+      "sha256": "600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
+      "size": 177962332,
+      "upstream_asset": "ProtonMail-7.12.14_19532.apk",
       "upstream_ref": "github:486409037:895946511:600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
       "upstream_tag": "7.12.14(19532)",
       "upstream_url": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.14(19532)",
-      "upstream_asset": "ProtonMail-7.12.14_19532.apk",
-      "published_at": "2026-12-17T13:25:59Z",
-      "mirrored_at": "2026-12-17T13:31:53Z",
-      "proprietary": false,
-      "homepage": "https://github.com/ProtonMail/android-mail",
-      "security_scan": {
-        "scanned_at": "2026-12-17T13:31:43Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v3 scheme (APK Signature Scheme v3): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 66,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1797148215,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
-          "checked_at": "2026-12-17T13:31:43Z"
-        }
-      },
+      "version_code": 19532,
+      "version_name": "7.12.14",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
@@ -639,47 +639,47 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/nodomain.freeyourgadget.gadgetbridge/"
     },
     {
-      "asset_name": "WhatsApp-2.26.49.81.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.49.81.apk",
-      "author": "WhatsApp",
-      "homepage": "https://www.whatsapp.com/android/",
-      "mirrored_at": "2026-12-15T14:13:39Z",
       "name": "WhatsApp",
+      "author": "WhatsApp",
       "package": "com.whatsapp",
+      "version_name": "2.27.1.70",
+      "version_code": 270107049,
+      "sha256": "c3bba5d2a6c9b15271405881598957394a8828503b01796257a8bfc7c1c637f2",
+      "size": 176804268,
+      "asset_name": "WhatsApp-2.27.1.70.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.27.1.70.apk",
+      "upstream_ref": "direct:|Thu, 17 Dec 2026 19:50:15 GMT|176804268",
+      "upstream_tag": null,
+      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
+      "upstream_asset": "WhatsApp.apk",
+      "published_at": "Thu, 17 Dec 2026 19:50:15 GMT",
+      "mirrored_at": "2026-12-17T22:17:45Z",
       "proprietary": true,
-      "published_at": "Mon, 14 Dec 2026 15:31:40 GMT",
+      "homepage": "https://www.whatsapp.com/android/",
       "security_scan": {
+        "scanned_at": "2026-12-17T22:17:34Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true",
             "Verified using v3.1 scheme (APK Signature Scheme v3.1): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-12-15T14:13:30Z",
         "virustotal": {
-          "checked_at": "2026-12-15T14:13:30Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1797263561,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/e94c6984e76cae8fddcd4e30fa3ecc25aec7734a7ac5df186f4fdc9e9c3df9f3",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 55
+          "undetected": 51,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1797544503,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/c3bba5d2a6c9b15271405881598957394a8828503b01796257a8bfc7c1c637f2",
+          "checked_at": "2026-12-17T22:17:34Z"
         }
       },
-      "sha256": "e94c6984e76cae8fddcd4e30fa3ecc25aec7734a7ac5df186f4fdc9e9c3df9f3",
-      "size": 175188041,
-      "upstream_asset": "WhatsApp.apk",
-      "upstream_ref": "direct:|Mon, 14 Dec 2026 15:31:40 GMT|175188041",
-      "upstream_tag": null,
-      "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "version_code": 264908149,
-      "version_name": "2.26.49.81",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"

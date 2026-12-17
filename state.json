@@ -425,19 +425,19 @@
       "version_name": "1.7.1"
     },
     "com.whatsapp": {
-      "asset_name": "WhatsApp-2.26.49.81.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.26.49.81.apk",
+      "asset_name": "WhatsApp-2.27.1.70.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/WhatsApp-2.27.1.70.apk",
       "author": "WhatsApp",
       "cert_sha256": [
         "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
         "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2"
       ],
       "homepage": "https://www.whatsapp.com/android/",
-      "mirrored_at": "2026-12-15T14:13:39Z",
+      "mirrored_at": "2026-12-17T22:17:45Z",
       "name": "WhatsApp",
       "package": "com.whatsapp",
       "proprietary": true,
-      "published_at": "Mon, 14 Dec 2026 15:31:40 GMT",
+      "published_at": "Thu, 17 Dec 2026 19:50:15 GMT",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -448,28 +448,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-15T14:13:30Z",
+        "scanned_at": "2026-12-17T22:17:34Z",
         "virustotal": {
-          "checked_at": "2026-12-15T14:13:30Z",
+          "checked_at": "2026-12-17T22:17:34Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1797263561,
+          "last_analysis_date": 1797544503,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/e94c6984e76cae8fddcd4e30fa3ecc25aec7734a7ac5df186f4fdc9e9c3df9f3",
+          "permalink": "https://www.virustotal.com/gui/file/c3bba5d2a6c9b15271405881598957394a8828503b01796257a8bfc7c1c637f2",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 55
+          "undetected": 51
         }
       },
-      "sha256": "e94c6984e76cae8fddcd4e30fa3ecc25aec7734a7ac5df186f4fdc9e9c3df9f3",
-      "size": 175188041,
+      "sha256": "c3bba5d2a6c9b15271405881598957394a8828503b01796257a8bfc7c1c637f2",
+      "size": 176804268,
       "upstream_asset": "WhatsApp.apk",
-      "upstream_ref": "direct:|Mon, 14 Dec 2026 15:31:40 GMT|175188041",
+      "upstream_ref": "direct:|Thu, 17 Dec 2026 19:50:15 GMT|176804268",
       "upstream_tag": null,
       "upstream_url": "https://www.whatsapp.com/android/current/WhatsApp.apk",
-      "version_code": 264908149,
-      "version_name": "2.26.49.81"
+      "version_code": 270107049,
+      "version_name": "2.27.1.70"
     },
     "de.seemoo.at_tracking_detection.release": {
       "asset_name": "AirGuard-3.1.4.apk",
