@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-17T06:12:45Z",
+  "exportedAt": "2026-12-17T13:31:57Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -273,8 +273,8 @@
       "author": "ProtonDriveApps",
       "name": "Proton Drive",
       "installedVersion": null,
-      "latestVersion": "3.4.0",
-      "apkUrls": "[[\"Proton-Drive-3.4.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.4.0.apk\"]]",
+      "latestVersion": "3.5.0",
+      "apkUrls": "[[\"Proton-Drive-3.5.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.5.0.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -284,11 +284,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.4.0",
+      "releaseUrl": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.5.0",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 224262567
+      "apkSizeBytes": 223467909
     },
     {
       "id": "ch.protonmail.android",
@@ -296,8 +296,8 @@
       "author": "ProtonMail",
       "name": "Proton Mail",
       "installedVersion": null,
-      "latestVersion": "7.12.13",
-      "apkUrls": "[[\"Proton-Mail-7.12.13.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.13.apk\"]]",
+      "latestVersion": "7.12.14",
+      "apkUrls": "[[\"Proton-Mail-7.12.14.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.14.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -307,11 +307,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.13(19432)",
+      "releaseUrl": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.14(19532)",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 177700188
+      "apkSizeBytes": 177962332
     },
     {
       "id": "com.ai.venice",

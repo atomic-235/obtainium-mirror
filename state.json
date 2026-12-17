@@ -44,18 +44,18 @@
       "version_name": "5.9.15"
     },
     "ch.protonmail.android": {
-      "asset_name": "Proton-Mail-7.12.13.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.13.apk",
+      "asset_name": "Proton-Mail-7.12.14.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Mail-7.12.14.apk",
       "author": "ProtonMail",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
       "homepage": "https://github.com/ProtonMail/android-mail",
-      "mirrored_at": "2026-12-09T11:44:47Z",
+      "mirrored_at": "2026-12-17T13:31:53Z",
       "name": "Proton Mail",
       "package": "ch.protonmail.android",
       "proprietary": false,
-      "published_at": "2026-12-09T08:37:34Z",
+      "published_at": "2026-12-17T13:25:59Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -63,28 +63,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-09T11:44:35Z",
+        "scanned_at": "2026-12-17T13:31:43Z",
         "virustotal": {
-          "checked_at": "2026-12-09T11:44:35Z",
+          "checked_at": "2026-12-17T13:31:43Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1796648559,
+          "last_analysis_date": 1797148215,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
+          "permalink": "https://www.virustotal.com/gui/file/600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 64
+          "undetected": 66
         }
       },
-      "sha256": "dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
-      "size": 177700188,
-      "upstream_asset": "ProtonMail-7.12.13_19432.apk",
-      "upstream_ref": "github:474859190:854480593:dbc7bc9b0c38bad49b1cbeadbe4878b4ad9bd46f7ea251706196194fd46c74e9",
-      "upstream_tag": "7.12.13(19432)",
-      "upstream_url": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.13(19432)",
-      "version_code": 19432,
-      "version_name": "7.12.13"
+      "sha256": "600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
+      "size": 177962332,
+      "upstream_asset": "ProtonMail-7.12.14_19532.apk",
+      "upstream_ref": "github:486409037:895946511:600d0e9438d3fd69d997caa8fa57fe0bdba4b68163b43180998a889a6a9b97fb",
+      "upstream_tag": "7.12.14(19532)",
+      "upstream_url": "https://github.com/ProtonMail/android-mail/releases/tag/7.12.14(19532)",
+      "version_code": 19532,
+      "version_name": "7.12.14"
     },
     "ch.protonvpn.android.reproducible": {
       "asset_name": "Proton-VPN-5.22.38.0.apk",
@@ -703,18 +703,18 @@
       "version_name": "1.22.0"
     },
     "me.proton.android.drive": {
-      "asset_name": "Proton-Drive-3.4.0.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.4.0.apk",
+      "asset_name": "Proton-Drive-3.5.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.5.0.apk",
       "author": "ProtonDriveApps",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
       "homepage": "https://github.com/ProtonDriveApps/android-drive",
-      "mirrored_at": "2026-11-27T21:29:41Z",
+      "mirrored_at": "2026-12-17T13:31:40Z",
       "name": "Proton Drive",
       "package": "me.proton.android.drive",
       "proprietary": false,
-      "published_at": "2026-11-27T12:53:23Z",
+      "published_at": "2026-12-17T09:26:39Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -722,28 +722,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-11-27T21:29:32Z",
+        "scanned_at": "2026-12-17T13:31:04Z",
         "virustotal": {
-          "checked_at": "2026-11-27T21:29:32Z",
+          "checked_at": "2026-12-17T13:31:04Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1795798996,
+          "last_analysis_date": 1797498166,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/f54f5c20a42c819733df104dbc365fef4a1ad7ef1cb372093055d177184b5ca7",
+          "permalink": "https://www.virustotal.com/gui/file/83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 65
+          "undetected": 57
         }
       },
-      "sha256": "f54f5c20a42c819733df104dbc365fef4a1ad7ef1cb372093055d177184b5ca7",
-      "size": 224262567,
-      "upstream_asset": "ProtonDrive-3.4.0.4893.apk",
-      "upstream_ref": "github:460597548:800482249:f54f5c20a42c819733df104dbc365fef4a1ad7ef1cb372093055d177184b5ca7",
-      "upstream_tag": "3.4.0",
-      "upstream_url": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.4.0",
-      "version_code": 48931,
-      "version_name": "3.4.0"
+      "sha256": "83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
+      "size": 223467909,
+      "upstream_asset": "ProtonDrive-3.5.0.5052.apk",
+      "upstream_ref": "github:486111135:895021383:83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
+      "upstream_tag": "3.5.0",
+      "upstream_url": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.5.0",
+      "version_code": 50521,
+      "version_name": "3.5.0"
     },
     "nodomain.freeyourgadget.gadgetbridge": {
       "asset_name": "Gadgetbridge-2026.11.1.apk",
