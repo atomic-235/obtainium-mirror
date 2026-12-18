@@ -217,18 +217,18 @@
       "version_name": "2.00.3.169"
     },
     "com.chiller3.rsaf": {
-      "asset_name": "RSAF-4.23.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.23.apk",
+      "asset_name": "RSAF-4.24.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.24.apk",
       "author": "chenxiaolong",
       "cert_sha256": [
         "b2506499bea1c5a6e658f07be6773fe486999dc124204c6522af7407503ac9f9"
       ],
       "homepage": "https://github.com/chenxiaolong/RSAF",
-      "mirrored_at": "2026-12-12T09:47:18Z",
+      "mirrored_at": "2026-12-18T05:40:07Z",
       "name": "RSAF",
       "package": "com.chiller3.rsaf",
       "proprietary": false,
-      "published_at": "2026-12-11T23:32:16Z",
+      "published_at": "2026-12-18T01:56:37Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -236,28 +236,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-12T09:47:13Z",
+        "scanned_at": "2026-12-18T05:40:03Z",
         "virustotal": {
-          "checked_at": "2026-12-12T09:47:13Z",
+          "checked_at": "2026-12-18T05:40:03Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1797032001,
+          "last_analysis_date": 1797559102,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/1918cbcf06cd7ffe38d21fe1a94f0a5cc676aeb1db67c5c93f3c6477d6097e08",
+          "permalink": "https://www.virustotal.com/gui/file/a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
           "undetected": 67
         }
       },
-      "sha256": "1918cbcf06cd7ffe38d21fe1a94f0a5cc676aeb1db67c5c93f3c6477d6097e08",
-      "size": 73046883,
-      "upstream_asset": "RSAF-4.23-arm64-v8a-release.apk",
-      "upstream_ref": "github:478982808:867737526:1918cbcf06cd7ffe38d21fe1a94f0a5cc676aeb1db67c5c93f3c6477d6097e08",
-      "upstream_tag": "v4.23",
-      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.23",
-      "version_code": 268034,
-      "version_name": "4.23"
+      "sha256": "a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
+      "size": 73076355,
+      "upstream_asset": "RSAF-4.24-arm64-v8a-release.apk",
+      "upstream_ref": "github:487282259:898864808:a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
+      "upstream_tag": "v4.24",
+      "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.24",
+      "version_code": 268290,
+      "version_name": "4.24"
     },
     "com.foobnix.pro.pdf.reader": {
       "asset_name": "Librera-FD-10.3.1-fdroid.apk",
@@ -552,18 +552,18 @@
       "version_name": "0.10.0"
     },
     "dev.imranr.obtainium": {
-      "asset_name": "Obtainium-1.7.5.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Obtainium-1.7.5.apk",
+      "asset_name": "Obtainium-1.7.6.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Obtainium-1.7.6.apk",
       "author": "ImranR98",
       "cert_sha256": [
         "b353601f6a1d5fd6603ae2f50be80cf301367b86b6ab8b1f66243da96cd57362"
       ],
       "homepage": "https://github.com/ImranR98/Obtainium",
-      "mirrored_at": "2026-11-24T00:06:45Z",
+      "mirrored_at": "2026-12-18T05:39:50Z",
       "name": "Obtainium",
       "package": "dev.imranr.obtainium",
       "proprietary": false,
-      "published_at": "2026-11-23T19:41:54Z",
+      "published_at": "2026-12-18T05:01:20Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -572,28 +572,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-11-24T00:06:41Z",
+        "scanned_at": "2026-12-18T05:39:47Z",
         "virustotal": {
-          "checked_at": "2026-11-24T00:06:41Z",
+          "checked_at": "2026-12-18T05:39:47Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1795470161,
+          "last_analysis_date": 1797570136,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/dd80da62348d5ad57a8d53ef4247f90d4f58c396a4ab797218ca3eb6d3b96918",
+          "permalink": "https://www.virustotal.com/gui/file/0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 66
+          "undetected": 67
         }
       },
-      "sha256": "dd80da62348d5ad57a8d53ef4247f90d4f58c396a4ab797218ca3eb6d3b96918",
-      "size": 34089646,
+      "sha256": "0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
+      "size": 34351790,
       "upstream_asset": "app-arm64-v8a-release.apk",
-      "upstream_ref": "github:455873064:784265691:dd80da62348d5ad57a8d53ef4247f90d4f58c396a4ab797218ca3eb6d3b96918",
-      "upstream_tag": "v1.7.5",
-      "upstream_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.5",
-      "version_code": 33633,
-      "version_name": "1.7.5"
+      "upstream_ref": "github:487355783:899374639:0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
+      "upstream_tag": "v1.7.6",
+      "upstream_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.6",
+      "version_code": 33643,
+      "version_name": "1.7.6"
     },
     "helium314.keyboard": {
       "asset_name": "HeliBoard-4.2.apk",
