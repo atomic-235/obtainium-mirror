@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-18T05:40:11Z",
+  "generated_at": "2026-12-18T13:04:04Z",
   "apps": [
     {
-      "name": "Obtainium",
-      "author": "ImranR98",
-      "package": "dev.imranr.obtainium",
-      "version_name": "1.7.6",
-      "version_code": 33643,
-      "sha256": "0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
-      "size": 34351790,
       "asset_name": "Obtainium-1.7.6.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Obtainium-1.7.6.apk",
-      "upstream_ref": "github:487355783:899374639:0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
-      "upstream_tag": "v1.7.6",
-      "upstream_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.6",
-      "upstream_asset": "app-arm64-v8a-release.apk",
-      "published_at": "2026-12-18T05:01:20Z",
-      "mirrored_at": "2026-12-18T05:39:50Z",
-      "proprietary": false,
+      "author": "ImranR98",
       "homepage": "https://github.com/ImranR98/Obtainium",
+      "mirrored_at": "2026-12-18T05:39:50Z",
+      "name": "Obtainium",
+      "package": "dev.imranr.obtainium",
+      "proprietary": false,
+      "published_at": "2026-12-18T05:01:20Z",
       "security_scan": {
-        "scanned_at": "2026-12-18T05:39:47Z",
         "apksigner": {
-          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true"
-          ]
+          ],
+          "status": "verified"
         },
+        "scanned_at": "2026-12-18T05:39:47Z",
         "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 67,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1797570136,
+          "checked_at": "2026-12-18T05:39:47Z",
           "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1797570136,
+          "malicious": 0,
           "permalink": "https://www.virustotal.com/gui/file/0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
-          "checked_at": "2026-12-18T05:39:47Z"
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 67
         }
       },
+      "sha256": "0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
+      "size": 34351790,
+      "upstream_asset": "app-arm64-v8a-release.apk",
+      "upstream_ref": "github:487355783:899374639:0e15ab30650e7b6ef9166e2b81cc09251009fb2430b8544c9d78fdd4819c9010",
+      "upstream_tag": "v1.7.6",
+      "upstream_url": "https://github.com/ImranR98/Obtainium/releases/tag/v1.7.6",
+      "version_code": 33643,
+      "version_name": "1.7.6",
       "cert_sha256": [
         "b353601f6a1d5fd6603ae2f50be80cf301367b86b6ab8b1f66243da96cd57362"
       ],
@@ -379,44 +379,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.foobnix.pro.pdf.reader/"
     },
     {
-      "name": "RSAF",
-      "author": "chenxiaolong",
-      "package": "com.chiller3.rsaf",
-      "version_name": "4.24",
-      "version_code": 268290,
-      "sha256": "a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
-      "size": 73076355,
       "asset_name": "RSAF-4.24.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/RSAF-4.24.apk",
+      "author": "chenxiaolong",
+      "homepage": "https://github.com/chenxiaolong/RSAF",
+      "mirrored_at": "2026-12-18T05:40:07Z",
+      "name": "RSAF",
+      "package": "com.chiller3.rsaf",
+      "proprietary": false,
+      "published_at": "2026-12-18T01:56:37Z",
+      "security_scan": {
+        "apksigner": {
+          "schemes": [
+            "Verified using v2 scheme (APK Signature Scheme v2): true"
+          ],
+          "status": "verified"
+        },
+        "scanned_at": "2026-12-18T05:40:03Z",
+        "virustotal": {
+          "checked_at": "2026-12-18T05:40:03Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1797559102,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 67
+        }
+      },
+      "sha256": "a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
+      "size": 73076355,
+      "upstream_asset": "RSAF-4.24-arm64-v8a-release.apk",
       "upstream_ref": "github:487282259:898864808:a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
       "upstream_tag": "v4.24",
       "upstream_url": "https://github.com/chenxiaolong/RSAF/releases/tag/v4.24",
-      "upstream_asset": "RSAF-4.24-arm64-v8a-release.apk",
-      "published_at": "2026-12-18T01:56:37Z",
-      "mirrored_at": "2026-12-18T05:40:07Z",
-      "proprietary": false,
-      "homepage": "https://github.com/chenxiaolong/RSAF",
-      "security_scan": {
-        "scanned_at": "2026-12-18T05:40:03Z",
-        "apksigner": {
-          "status": "verified",
-          "schemes": [
-            "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ]
-        },
-        "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 67,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1797559102,
-          "detections": [],
-          "permalink": "https://www.virustotal.com/gui/file/a228614bb36c99f1df0bda8fb06c1e065a0462c1e95e1ab1c6fbda61c64e26fb",
-          "checked_at": "2026-12-18T05:40:03Z"
-        }
-      },
+      "version_code": 268290,
+      "version_name": "4.24",
       "cert_sha256": [
         "b2506499bea1c5a6e658f07be6773fe486999dc124204c6522af7407503ac9f9"
       ],
