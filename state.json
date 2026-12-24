@@ -131,18 +131,18 @@
       "version_name": "5.22.38.0"
     },
     "com.ai.venice": {
-      "asset_name": "Venice-AI-1.17.26.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.26.apk",
+      "asset_name": "Venice-AI-1.17.27.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Venice-AI-1.17.27.apk",
       "author": "venice.ai",
       "cert_sha256": [
         "bc1275ee9284a76d936782baaa8e8d6fd5c2a6ecbaef1d84a3a7222908975a5d"
       ],
       "homepage": "https://venice.ai/lp/download",
-      "mirrored_at": "2026-12-22T00:51:22Z",
+      "mirrored_at": "2026-12-24T18:59:59Z",
       "name": "Venice AI",
       "package": "com.ai.venice",
       "proprietary": true,
-      "published_at": "2026-12-21T16:02:51Z",
+      "published_at": "2026-12-24T16:17:36Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -150,28 +150,20 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-22T00:51:13Z",
+        "scanned_at": "2026-12-24T18:59:38Z",
         "virustotal": {
-          "checked_at": "2026-12-22T00:51:13Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1797893194,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/4acbfa4dcdf8ed08affbee0dbb2e61f7194ed757849f3da4f06bc55c9ef45707",
-          "reputation": 0,
-          "status": "found",
-          "suspicious": 0,
-          "undetected": 66
+          "permalink": "https://www.virustotal.com/gui/file/9e9da0c99b4a8958ae4b633aafeec19b12f63892287b1aaf8e944514c6a27888",
+          "status": "not_found"
         }
       },
-      "sha256": "4acbfa4dcdf8ed08affbee0dbb2e61f7194ed757849f3da4f06bc55c9ef45707",
-      "size": 224454535,
+      "sha256": "9e9da0c99b4a8958ae4b633aafeec19b12f63892287b1aaf8e944514c6a27888",
+      "size": 226924943,
       "upstream_asset": "venice.apk",
-      "upstream_ref": "github:491471520:916662737:4acbfa4dcdf8ed08affbee0dbb2e61f7194ed757849f3da4f06bc55c9ef45707",
-      "upstream_tag": "v1.17.26-59ecdde6-71ef-4643-a2cd-29edf61ff508",
-      "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.26-59ecdde6-71ef-4643-a2cd-29edf61ff508",
-      "version_code": 233,
-      "version_name": "1.17.26"
+      "upstream_ref": "github:496342009:935487606:9e9da0c99b4a8958ae4b633aafeec19b12f63892287b1aaf8e944514c6a27888",
+      "upstream_tag": "v1.17.27-c3fcd58f-3983-4469-a596-6f7d6f9843dd",
+      "upstream_url": "https://github.com/veniceai/venice-android/releases/tag/v1.17.27-c3fcd58f-3983-4469-a596-6f7d6f9843dd",
+      "version_code": 235,
+      "version_name": "1.17.27"
     },
     "com.akylas.documentscanner": {
       "asset_name": "OSS-Document-Scanner-2.00.3.169.apk",
@@ -338,18 +330,18 @@
       "version_name": "2.8.5 (29323272) fdroid"
     },
     "com.kunzisoft.keepass.libre": {
-      "asset_name": "KeePassDX-4.6.2.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.2.apk",
+      "asset_name": "KeePassDX-4.6.3.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/KeePassDX-4.6.3.apk",
       "author": "Kunzisoft",
       "cert_sha256": [
         "7d55b8af210381aabf960f07e17cf7857b6d2a642ca2da6bf0bdf1b200362f04"
       ],
       "homepage": "https://github.com/Kunzisoft/KeePassDX",
-      "mirrored_at": "2026-12-13T21:58:57Z",
+      "mirrored_at": "2026-12-24T18:59:25Z",
       "name": "KeePassDX",
       "package": "com.kunzisoft.keepass.libre",
       "proprietary": false,
-      "published_at": "2026-12-13T12:18:24Z",
+      "published_at": "2026-12-24T16:43:13Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -358,28 +350,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-13T21:58:54Z",
+        "scanned_at": "2026-12-24T18:59:22Z",
         "virustotal": {
-          "checked_at": "2026-12-13T21:58:54Z",
+          "checked_at": "2026-12-24T18:59:22Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1797183328,
+          "last_analysis_date": 1798130661,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
+          "permalink": "https://www.virustotal.com/gui/file/a02ebf4d4ce9e7c274979a793133b8037b755a98959933c1aedc7e2b1717cdf5",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 47
+          "undetected": 65
         }
       },
-      "sha256": "cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
-      "size": 16359011,
-      "upstream_asset": "KeePassDX-4.6.2-libre.apk",
-      "upstream_ref": "github:480375582:874480891:cd63cd41cb9aabc35099bdfa19b1f89c54839227e037e7251ef32609513fa4af",
-      "upstream_tag": "4.6.2",
-      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.2",
-      "version_code": 46200,
-      "version_name": "4.6.2"
+      "sha256": "a02ebf4d4ce9e7c274979a793133b8037b755a98959933c1aedc7e2b1717cdf5",
+      "size": 16374273,
+      "upstream_asset": "KeePassDX-4.6.3-libre.apk",
+      "upstream_ref": "github:496368721:935611810:a02ebf4d4ce9e7c274979a793133b8037b755a98959933c1aedc7e2b1717cdf5",
+      "upstream_tag": "4.6.3",
+      "upstream_url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3",
+      "version_code": 46300,
+      "version_name": "4.6.3"
     },
     "com.openappslabs.coffee": {
       "asset_name": "Coffee-1.7.1.apk",
