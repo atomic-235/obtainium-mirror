@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-25T06:33:05Z",
+  "exportedAt": "2026-12-25T18:52:34Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -342,8 +342,8 @@
       "author": "Freeyourgadget",
       "name": "Gadgetbridge",
       "installedVersion": null,
-      "latestVersion": "2026.11.1",
-      "apkUrls": "[[\"Gadgetbridge-2026.11.1.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Gadgetbridge-2026.11.1.apk\"]]",
+      "latestVersion": "2026.12.0",
+      "apkUrls": "[[\"Gadgetbridge-2026.12.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Gadgetbridge-2026.12.0.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -353,11 +353,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://codeberg.org/Freeyourgadget/Gadgetbridge/releases/tag/2026.11.1",
+      "releaseUrl": "https://codeberg.org/Freeyourgadget/Gadgetbridge/releases/tag/2026.12.0",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 23920259
+      "apkSizeBytes": 24757823
     },
     {
       "id": "com.whatsapp",

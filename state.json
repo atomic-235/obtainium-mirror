@@ -738,41 +738,48 @@
       "version_name": "3.5.0"
     },
     "nodomain.freeyourgadget.gadgetbridge": {
-      "asset_name": "Gadgetbridge-2026.11.1.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Gadgetbridge-2026.11.1.apk",
+      "asset_name": "Gadgetbridge-2026.12.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Gadgetbridge-2026.12.0.apk",
       "author": "Freeyourgadget",
       "cert_sha256": [
         "01cce9316fcb77ea02c6dea81fde9f3176469202c0cea0514c0e03cb969bc7be"
       ],
       "homepage": "https://codeberg.org/Freeyourgadget/Gadgetbridge",
-      "mirrored_at": "2026-11-08T16:19:49Z",
+      "mirrored_at": "2026-12-25T18:52:32Z",
       "name": "Gadgetbridge",
       "package": "nodomain.freeyourgadget.gadgetbridge",
       "proprietary": false,
-      "published_at": "2026-11-07T22:22:55+01:00",
+      "published_at": "2026-12-25T09:50:35+01:00",
       "security_scan": {
         "apksigner": {
           "schemes": [
-            "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true"
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-11-08T16:19:46Z",
+        "scanned_at": "2026-12-25T18:52:13Z",
         "virustotal": {
-          "reason": "VT_API_KEY not set",
-          "status": "skipped"
+          "checked_at": "2026-12-25T18:52:13Z",
+          "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1798212253,
+          "malicious": 0,
+          "permalink": "https://www.virustotal.com/gui/file/2aedeef480e74ca41854fa8e91967577cc4e38b77f0c68120a385a1b29070feb",
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 63
         }
       },
-      "sha256": "514320f301c652549d42f1556b1ddd2761566194f046248a0b35e9be8f5aa0b3",
-      "size": 23920259,
-      "upstream_asset": "gadgetbridge-2026.11.1.apk",
-      "upstream_ref": "forgejo:13490691:2186064:23920259",
-      "upstream_tag": "2026.11.1",
-      "upstream_url": "https://codeberg.org/Freeyourgadget/Gadgetbridge/releases/tag/2026.11.1",
-      "version_code": 257,
-      "version_name": "2026.11.1"
+      "sha256": "2aedeef480e74ca41854fa8e91967577cc4e38b77f0c68120a385a1b29070feb",
+      "size": 24757823,
+      "upstream_asset": "gadgetbridge-2026.12.0.apk",
+      "upstream_ref": "forgejo:14788652:2477087:24757823",
+      "upstream_tag": "2026.12.0",
+      "upstream_url": "https://codeberg.org/Freeyourgadget/Gadgetbridge/releases/tag/2026.12.0",
+      "version_code": 258,
+      "version_name": "2026.12.0"
     },
     "org.schabi.newpipe": {
       "asset_name": "NewPipe-0.29.3.apk",
