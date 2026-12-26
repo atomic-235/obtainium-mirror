@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:52:34Z",
+  "generated_at": "2026-12-26T06:18:11Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.6.apk",
@@ -593,45 +593,45 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.ai.venice/"
     },
     {
-      "name": "Gadgetbridge",
-      "author": "Freeyourgadget",
-      "package": "nodomain.freeyourgadget.gadgetbridge",
-      "version_name": "2026.12.0",
-      "version_code": 258,
-      "sha256": "2aedeef480e74ca41854fa8e91967577cc4e38b77f0c68120a385a1b29070feb",
-      "size": 24757823,
       "asset_name": "Gadgetbridge-2026.12.0.apk",
       "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Gadgetbridge-2026.12.0.apk",
-      "upstream_ref": "forgejo:14788652:2477087:24757823",
-      "upstream_tag": "2026.12.0",
-      "upstream_url": "https://codeberg.org/Freeyourgadget/Gadgetbridge/releases/tag/2026.12.0",
-      "upstream_asset": "gadgetbridge-2026.12.0.apk",
-      "published_at": "2026-12-25T09:50:35+01:00",
-      "mirrored_at": "2026-12-25T18:52:32Z",
-      "proprietary": false,
+      "author": "Freeyourgadget",
       "homepage": "https://codeberg.org/Freeyourgadget/Gadgetbridge",
+      "mirrored_at": "2026-12-25T18:52:32Z",
+      "name": "Gadgetbridge",
+      "package": "nodomain.freeyourgadget.gadgetbridge",
+      "proprietary": false,
+      "published_at": "2026-12-25T09:50:35+01:00",
       "security_scan": {
-        "scanned_at": "2026-12-25T18:52:13Z",
         "apksigner": {
-          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true",
             "Verified using v3 scheme (APK Signature Scheme v3): true"
-          ]
+          ],
+          "status": "verified"
         },
+        "scanned_at": "2026-12-25T18:52:13Z",
         "virustotal": {
-          "status": "found",
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 63,
-          "harmless": 0,
-          "reputation": 0,
-          "last_analysis_date": 1798212253,
+          "checked_at": "2026-12-25T18:52:13Z",
           "detections": [],
+          "harmless": 0,
+          "last_analysis_date": 1798212253,
+          "malicious": 0,
           "permalink": "https://www.virustotal.com/gui/file/2aedeef480e74ca41854fa8e91967577cc4e38b77f0c68120a385a1b29070feb",
-          "checked_at": "2026-12-25T18:52:13Z"
+          "reputation": 0,
+          "status": "found",
+          "suspicious": 0,
+          "undetected": 63
         }
       },
+      "sha256": "2aedeef480e74ca41854fa8e91967577cc4e38b77f0c68120a385a1b29070feb",
+      "size": 24757823,
+      "upstream_asset": "gadgetbridge-2026.12.0.apk",
+      "upstream_ref": "forgejo:14788652:2477087:24757823",
+      "upstream_tag": "2026.12.0",
+      "upstream_url": "https://codeberg.org/Freeyourgadget/Gadgetbridge/releases/tag/2026.12.0",
+      "version_code": 258,
+      "version_name": "2026.12.0",
       "cert_sha256": [
         "01cce9316fcb77ea02c6dea81fde9f3176469202c0cea0514c0e03cb969bc7be"
       ],
