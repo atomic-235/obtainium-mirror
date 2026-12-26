@@ -166,18 +166,18 @@
       "version_name": "1.17.27"
     },
     "com.akylas.documentscanner": {
-      "asset_name": "OSS-Document-Scanner-2.00.3.169.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.3.169.apk",
+      "asset_name": "OSS-Document-Scanner-2.00.4.170.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/OSS-Document-Scanner-2.00.4.170.apk",
       "author": "ossappscollective",
       "cert_sha256": [
         "0d10aa10e03a7e769722be4388be63bd157a7b7bf196fb3cebab8737f96ca871"
       ],
       "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
-      "mirrored_at": "2026-12-09T11:44:06Z",
+      "mirrored_at": "2026-12-26T13:29:55Z",
       "name": "OSS Document Scanner",
       "package": "com.akylas.documentscanner",
       "proprietary": false,
-      "published_at": "2026-12-08T21:48:16Z",
+      "published_at": "2026-12-26T10:55:27Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -185,28 +185,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-09T11:44:02Z",
+        "scanned_at": "2026-12-26T13:29:51Z",
         "virustotal": {
-          "checked_at": "2026-12-09T11:44:02Z",
+          "checked_at": "2026-12-26T13:29:51Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1796766912,
+          "last_analysis_date": 1798282869,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
+          "permalink": "https://www.virustotal.com/gui/file/7c71244aadab086d1b8e384668436ca23a9b2a376cb59e1fef20a12aa57c4c4f",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 61
+          "undetected": 68
         }
       },
-      "sha256": "9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
-      "size": 13321270,
+      "sha256": "7c71244aadab086d1b8e384668436ca23a9b2a376cb59e1fef20a12aa57c4c4f",
+      "size": 13264351,
       "upstream_asset": "app-arm64-v8a-release.apk",
-      "upstream_ref": "github:474378274:852445999:9160dd2c72655822044e96f72ddfc1bca91f0a9397d4ec572d6d7fef44a7feaa",
-      "upstream_tag": "com.akylas.documentscanner/android/github/2.00.3/169",
-      "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.3/169",
-      "version_code": 169,
-      "version_name": "2.00.3.169"
+      "upstream_ref": "github:498312806:945936435:7c71244aadab086d1b8e384668436ca23a9b2a376cb59e1fef20a12aa57c4c4f",
+      "upstream_tag": "com.akylas.documentscanner/android/github/2.00.4/170",
+      "upstream_url": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/android/github/2.00.4/170",
+      "version_code": 170,
+      "version_name": "2.00.4.170"
     },
     "com.chiller3.rsaf": {
       "asset_name": "RSAF-4.24.apk",
