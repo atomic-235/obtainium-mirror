@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-29T07:27:28Z",
+  "exportedAt": "2026-12-29T20:13:27Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -204,8 +204,8 @@
       "author": "foobnix",
       "name": "Librera FD",
       "installedVersion": null,
-      "latestVersion": "10.3.1-fdroid",
-      "apkUrls": "[[\"Librera-FD-10.3.1-fdroid.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.3.1-fdroid.apk\"]]",
+      "latestVersion": "10.3.10-fdroid",
+      "apkUrls": "[[\"Librera-FD-10.3.10-fdroid.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.3.10-fdroid.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -215,11 +215,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/foobnix/LibreraReader/releases/tag/10.3.1",
+      "releaseUrl": "https://github.com/foobnix/LibreraReader/releases/tag/10.3.10",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 128481428
+      "apkSizeBytes": 128498844
     },
     {
       "id": "com.chiller3.rsaf",
@@ -273,8 +273,8 @@
       "author": "ProtonDriveApps",
       "name": "Proton Drive",
       "installedVersion": null,
-      "latestVersion": "3.5.0",
-      "apkUrls": "[[\"Proton-Drive-3.5.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.5.0.apk\"]]",
+      "latestVersion": "3.6.0",
+      "apkUrls": "[[\"Proton-Drive-3.6.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.6.0.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -284,11 +284,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.5.0",
+      "releaseUrl": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.6.0",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 223467909
+      "apkSizeBytes": 193261311
     },
     {
       "id": "ch.protonmail.android",

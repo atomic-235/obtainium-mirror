@@ -252,18 +252,18 @@
       "version_name": "4.24"
     },
     "com.foobnix.pro.pdf.reader": {
-      "asset_name": "Librera-FD-10.3.1-fdroid.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.3.1-fdroid.apk",
+      "asset_name": "Librera-FD-10.3.10-fdroid.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Librera-FD-10.3.10-fdroid.apk",
       "author": "foobnix",
       "cert_sha256": [
         "cdf4e1c31c41a55ed72896bf443ce56d50fb34bb933e3189b3ddc2609c90d8f9"
       ],
       "homepage": "https://github.com/foobnix/LibreraReader",
-      "mirrored_at": "2026-12-16T21:15:55Z",
+      "mirrored_at": "2026-12-29T20:12:56Z",
       "name": "Librera FD",
       "package": "com.foobnix.pro.pdf.reader",
       "proprietary": false,
-      "published_at": "2026-12-16T19:26:15Z",
+      "published_at": "2026-12-29T15:39:27Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -271,20 +271,20 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-16T21:15:48Z",
+        "scanned_at": "2026-12-29T20:12:45Z",
         "virustotal": {
-          "permalink": "https://www.virustotal.com/gui/file/0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
+          "permalink": "https://www.virustotal.com/gui/file/44ab1a38e3f0246c202855ecdcecf62bcf16c34bcdc68090e44064380b3ea711",
           "status": "not_found"
         }
       },
-      "sha256": "0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
-      "size": 128481428,
-      "upstream_asset": "Librera.Fdroid-10.3.1-mupdf-uni.apk",
-      "upstream_ref": "github:485341305:892068650:0750655d45cfbf92b92d23b534bfd40e83619f3c752fea68278918b768f25d28",
-      "upstream_tag": "10.3.1",
-      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.3.1",
-      "version_code": 7911,
-      "version_name": "10.3.1-fdroid"
+      "sha256": "44ab1a38e3f0246c202855ecdcecf62bcf16c34bcdc68090e44064380b3ea711",
+      "size": 128498844,
+      "upstream_asset": "Librera.Fdroid-10.3.10-mupdf-uni.apk",
+      "upstream_ref": "github:502609693:965926582:44ab1a38e3f0246c202855ecdcecf62bcf16c34bcdc68090e44064380b3ea711",
+      "upstream_tag": "10.3.10",
+      "upstream_url": "https://github.com/foobnix/LibreraReader/releases/tag/10.3.10",
+      "version_code": 7947,
+      "version_name": "10.3.10-fdroid"
     },
     "com.geeksville.mesh": {
       "asset_name": "Meshtastic-2.8.5-29323272-fdroid.apk",
@@ -695,18 +695,18 @@
       "version_name": "1.22.0"
     },
     "me.proton.android.drive": {
-      "asset_name": "Proton-Drive-3.5.0.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.5.0.apk",
+      "asset_name": "Proton-Drive-3.6.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Proton-Drive-3.6.0.apk",
       "author": "ProtonDriveApps",
       "cert_sha256": [
         "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853"
       ],
       "homepage": "https://github.com/ProtonDriveApps/android-drive",
-      "mirrored_at": "2026-12-17T13:31:40Z",
+      "mirrored_at": "2026-12-29T20:13:23Z",
       "name": "Proton Drive",
       "package": "me.proton.android.drive",
       "proprietary": false,
-      "published_at": "2026-12-17T09:26:39Z",
+      "published_at": "2026-12-29T12:48:36Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -714,28 +714,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-17T13:31:04Z",
+        "scanned_at": "2026-12-29T20:13:01Z",
         "virustotal": {
-          "checked_at": "2026-12-17T13:31:04Z",
+          "checked_at": "2026-12-29T20:13:01Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1797498166,
+          "last_analysis_date": 1798563924,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
+          "permalink": "https://www.virustotal.com/gui/file/32ea9c32974de59e2f0e871e621a27358e650a7a7181d3b6ca1814fc347a4c0f",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 57
+          "undetected": 56
         }
       },
-      "sha256": "83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
-      "size": 223467909,
-      "upstream_asset": "ProtonDrive-3.5.0.5052.apk",
-      "upstream_ref": "github:486111135:895021383:83a251f14b904971a5e363f02c0414f97e80652c8b55cab7cbc5a6ef134cfe0f",
-      "upstream_tag": "3.5.0",
-      "upstream_url": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.5.0",
-      "version_code": 50521,
-      "version_name": "3.5.0"
+      "sha256": "32ea9c32974de59e2f0e871e621a27358e650a7a7181d3b6ca1814fc347a4c0f",
+      "size": 193261311,
+      "upstream_asset": "ProtonDrive-3.6.0.5195.apk",
+      "upstream_ref": "github:502379517:965064027:32ea9c32974de59e2f0e871e621a27358e650a7a7181d3b6ca1814fc347a4c0f",
+      "upstream_tag": "3.6.0",
+      "upstream_url": "https://github.com/ProtonDriveApps/android-drive/releases/tag/3.6.0",
+      "version_code": 51951,
+      "version_name": "3.6.0"
     },
     "nodomain.freeyourgadget.gadgetbridge": {
       "asset_name": "Gadgetbridge-2026.12.0.apk",
