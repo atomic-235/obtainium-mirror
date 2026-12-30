@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:53:33Z",
+  "generated_at": "2026-12-30T19:46:29Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.6.apk",
@@ -848,45 +848,45 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.geeksville.mesh/"
     },
     {
-      "asset_name": "Telegram-13.4.6.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Telegram-13.4.6.apk",
-      "author": "Telegram",
-      "homepage": "https://telegram.org/android",
-      "mirrored_at": "2026-12-08T02:22:29Z",
       "name": "Telegram",
+      "author": "Telegram",
       "package": "org.telegram.messenger.web",
-      "proprietary": true,
+      "version_name": "13.5.0",
+      "version_code": 74949,
+      "sha256": "6c14dc1eaea56bb7bd042ec89b97cec667a442caffb85225686c2e8be6e59be9",
+      "size": 100444252,
+      "asset_name": "Telegram-13.5.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Telegram-13.5.0.apk",
+      "upstream_ref": "direct:\"4f26770045eab09eadb45b92afb0a21baf522df1\"||100444252",
+      "upstream_tag": null,
+      "upstream_url": "https://telegram.org/dl/android/apk",
+      "upstream_asset": "apk",
       "published_at": null,
+      "mirrored_at": "2026-12-30T19:46:29Z",
+      "proprietary": true,
+      "homepage": "https://telegram.org/android",
       "security_scan": {
+        "scanned_at": "2026-12-30T19:46:11Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v1 scheme (JAR signing): true",
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-12-08T02:22:23Z",
         "virustotal": {
-          "checked_at": "2026-12-08T02:22:23Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1796674625,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 37
+          "undetected": 54,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1798656999,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/6c14dc1eaea56bb7bd042ec89b97cec667a442caffb85225686c2e8be6e59be9",
+          "checked_at": "2026-12-30T19:46:11Z"
         }
       },
-      "sha256": "aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520",
-      "size": 98112194,
-      "upstream_asset": "apk",
-      "upstream_ref": "direct:\"83c510cc9a5458e45300a6007750165cbc62a7e9\"||98112194",
-      "upstream_tag": null,
-      "upstream_url": "https://telegram.org/dl/android/apk",
-      "version_code": 74219,
-      "version_name": "13.4.6",
       "cert_sha256": [
         "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
       ],
