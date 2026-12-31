@@ -374,18 +374,18 @@
       "version_name": "4.6.3"
     },
     "com.openappslabs.coffee": {
-      "asset_name": "Coffee-1.7.1.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Coffee-1.7.1.apk",
+      "asset_name": "Coffee-1.8.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Coffee-1.8.0.apk",
       "author": "OpenAppsLabs",
       "cert_sha256": [
         "d753f0b3167ecbf2addfbc4fd5d152c1204c9c636bbd8dcf90ec89406aa6bb1c"
       ],
       "homepage": "https://github.com/OpenAppsLabs/Coffee",
-      "mirrored_at": "2026-12-04T08:04:21Z",
+      "mirrored_at": "2026-12-31T06:55:28Z",
       "name": "Coffee",
       "package": "com.openappslabs.coffee",
       "proprietary": false,
-      "published_at": "2026-12-03T13:59:19Z",
+      "published_at": "2026-12-30T20:52:33Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -393,28 +393,20 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-12-04T08:04:17Z",
+        "scanned_at": "2026-12-31T06:55:26Z",
         "virustotal": {
-          "checked_at": "2026-12-04T08:04:17Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1796316591,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/36b3bd3f36a2f99d7095be67e4fb54d4cafbba9ac0e72ce5c884c5b677a66759",
-          "reputation": 0,
-          "status": "found",
-          "suspicious": 0,
-          "undetected": 67
+          "permalink": "https://www.virustotal.com/gui/file/6ad2d37d9d0ca8ca2ce80e3b7e058130283fa019ad88b56acffdf9614f2c6058",
+          "status": "not_found"
         }
       },
-      "sha256": "36b3bd3f36a2f99d7095be67e4fb54d4cafbba9ac0e72ce5c884c5b677a66759",
-      "size": 3916286,
+      "sha256": "6ad2d37d9d0ca8ca2ce80e3b7e058130283fa019ad88b56acffdf9614f2c6058",
+      "size": 4034148,
       "upstream_asset": "app-release.apk",
-      "upstream_ref": "github:467824358:827434406:36b3bd3f36a2f99d7095be67e4fb54d4cafbba9ac0e72ce5c884c5b677a66759",
-      "upstream_tag": "v1.7.1",
-      "upstream_url": "https://github.com/OpenAppsLabs/Coffee/releases/tag/v1.7.1",
-      "version_code": 11,
-      "version_name": "1.7.1"
+      "upstream_ref": "github:504505472:974019496:6ad2d37d9d0ca8ca2ce80e3b7e058130283fa019ad88b56acffdf9614f2c6058",
+      "upstream_tag": "v1.8.0",
+      "upstream_url": "https://github.com/OpenAppsLabs/Coffee/releases/tag/v1.8.0",
+      "version_code": 12,
+      "version_name": "1.8.0"
     },
     "com.whatsapp": {
       "asset_name": "WhatsApp-2.27.1.71.apk",
@@ -782,18 +774,18 @@
       "version_name": "2026.12.0"
     },
     "org.schabi.newpipe": {
-      "asset_name": "NewPipe-0.29.3.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/NewPipe-0.29.3.apk",
+      "asset_name": "NewPipe-0.29.4.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/NewPipe-0.29.4.apk",
       "author": "TeamNewPipe",
       "cert_sha256": [
         "cb84069bd68116bafae5ee4ee5b08a567aa6d898404e7cb12f9e756df5cf5cab"
       ],
       "homepage": "https://github.com/TeamNewPipe/NewPipe",
-      "mirrored_at": "2026-11-10T19:53:24Z",
+      "mirrored_at": "2026-12-31T06:55:45Z",
       "name": "NewPipe",
       "package": "org.schabi.newpipe",
       "proprietary": false,
-      "published_at": "2026-11-10T09:52:10Z",
+      "published_at": "2026-12-30T20:58:57Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -803,28 +795,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-11-10T19:53:22Z",
+        "scanned_at": "2026-12-31T06:55:42Z",
         "virustotal": {
-          "checked_at": "2026-11-10T19:53:22Z",
+          "checked_at": "2026-12-31T06:55:42Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1794338360,
+          "last_analysis_date": 1798692519,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
+          "permalink": "https://www.virustotal.com/gui/file/def06224f5d0fbd8381e99bf5099dc2d8981fd358c91ea320834abc46538e0c6",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 68
+          "undetected": 65
         }
       },
-      "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
-      "size": 16980865,
-      "upstream_asset": "NewPipe_v0.29.3.apk",
-      "upstream_ref": "github:440032937:730910872:0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
-      "upstream_tag": "v0.29.3",
-      "upstream_url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
-      "version_code": 1017,
-      "version_name": "0.29.3"
+      "sha256": "def06224f5d0fbd8381e99bf5099dc2d8981fd358c91ea320834abc46538e0c6",
+      "size": 17554749,
+      "upstream_asset": "NewPipe_v0.29.4.apk",
+      "upstream_ref": "github:449643789:974039358:def06224f5d0fbd8381e99bf5099dc2d8981fd358c91ea320834abc46538e0c6",
+      "upstream_tag": "v0.29.4",
+      "upstream_url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.4",
+      "version_code": 1018,
+      "version_name": "0.29.4"
     },
     "org.telegram.messenger.web": {
       "asset_name": "Telegram-13.5.0.apk",

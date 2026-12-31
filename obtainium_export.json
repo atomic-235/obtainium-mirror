@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2026-12-30T19:46:29Z",
+  "exportedAt": "2026-12-31T06:55:50Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -135,8 +135,8 @@
       "author": "OpenAppsLabs",
       "name": "Coffee",
       "installedVersion": null,
-      "latestVersion": "1.7.1",
-      "apkUrls": "[[\"Coffee-1.7.1.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Coffee-1.7.1.apk\"]]",
+      "latestVersion": "1.8.0",
+      "apkUrls": "[[\"Coffee-1.8.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Coffee-1.8.0.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -146,11 +146,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/OpenAppsLabs/Coffee/releases/tag/v1.7.1",
+      "releaseUrl": "https://github.com/OpenAppsLabs/Coffee/releases/tag/v1.8.0",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 3916286
+      "apkSizeBytes": 4034148
     },
     {
       "id": "dev.chungjungsoo.gptmobile",
@@ -181,8 +181,8 @@
       "author": "TeamNewPipe",
       "name": "NewPipe",
       "installedVersion": null,
-      "latestVersion": "0.29.3",
-      "apkUrls": "[[\"NewPipe-0.29.3.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/NewPipe-0.29.3.apk\"]]",
+      "latestVersion": "0.29.4",
+      "apkUrls": "[[\"NewPipe-0.29.4.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/NewPipe-0.29.4.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -192,11 +192,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
+      "releaseUrl": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.4",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 16980865
+      "apkSizeBytes": 17554749
     },
     {
       "id": "com.foobnix.pro.pdf.reader",
