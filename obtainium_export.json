@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "appVersion": "0.0.0",
-  "exportedAt": "2027-01-01T20:08:34Z",
+  "exportedAt": "2027-01-02T06:50:39Z",
   "settings": {
     "checkOnStart": true,
     "welcomeShown": true,
@@ -66,8 +66,8 @@
       "author": "hiddify",
       "name": "Hiddify",
       "installedVersion": null,
-      "latestVersion": "5.9.15",
-      "apkUrls": "[[\"Hiddify-5.9.15.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Hiddify-5.9.15.apk\"]]",
+      "latestVersion": "6.5.0",
+      "apkUrls": "[[\"Hiddify-6.5.0.apk\",\"https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Hiddify-6.5.0.apk\"]]",
       "otherAssetUrls": "[]",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"intermediateLink\":[],\"customLinkFilterRegex\":\"\\\\.apk$\",\"filterByLinkText\":false,\"matchLinksOutsideATags\":false,\"skipSort\":true,\"reverseSort\":false,\"sortByLastLinkSegment\":false,\"versionExtractWholePage\":true,\"versionExtractionRegEx\":\"<span id=\\\"version\\\">([^<]+)</span>\",\"matchGroupToUse\":\"1\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"trackOnly\":false,\"defaultPseudoVersioningMethod\":\"ETag\",\"zippedApkFilterRegEx\":\"\",\"requestHeader\":[],\"allowInsecure\":false,\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"refreshBeforeDownload\":false,\"about\":\"\"}",
@@ -77,11 +77,11 @@
       "categories": [],
       "releaseDate": null,
       "changeLog": null,
-      "releaseUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15",
+      "releaseUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v6.5.0",
       "overrideSource": "HTML",
       "allowIdChange": false,
       "pendingRepoRenameUrl": null,
-      "apkSizeBytes": 67260345
+      "apkSizeBytes": 69075544
     },
     {
       "id": "helium314.keyboard",

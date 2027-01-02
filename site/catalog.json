@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:08:34Z",
+  "generated_at": "2027-01-02T06:50:39Z",
   "apps": [
     {
       "asset_name": "Obtainium-1.7.6.apk",
@@ -91,44 +91,44 @@
       "page": "https://atomic-235.github.io/obtainium-mirror/apps/com.akylas.documentscanner/"
     },
     {
-      "asset_name": "Hiddify-5.9.15.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Hiddify-5.9.15.apk",
-      "author": "hiddify",
-      "homepage": "https://github.com/hiddify/hiddify-app",
-      "mirrored_at": "2026-11-24T10:08:18Z",
       "name": "Hiddify",
+      "author": "hiddify",
       "package": "app.hiddify.com",
+      "version_name": "6.5.0",
+      "version_code": 60500,
+      "sha256": "d0e8a4f9511f1b997d4e3c88206eda24ca61551f39368170545b7917f33d083c",
+      "size": 69075544,
+      "asset_name": "Hiddify-6.5.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Hiddify-6.5.0.apk",
+      "upstream_ref": "github:507059205:986662003:d0e8a4f9511f1b997d4e3c88206eda24ca61551f39368170545b7917f33d083c",
+      "upstream_tag": "v6.5.0",
+      "upstream_url": "https://github.com/hiddify/hiddify-app/releases/tag/v6.5.0",
+      "upstream_asset": "Hiddify-Android-arm64.apk",
+      "published_at": "2027-01-02T00:17:35Z",
+      "mirrored_at": "2027-01-02T06:50:33Z",
       "proprietary": false,
-      "published_at": "2026-11-19T07:44:59Z",
+      "homepage": "https://github.com/hiddify/hiddify-app",
       "security_scan": {
+        "scanned_at": "2027-01-02T06:50:29Z",
         "apksigner": {
+          "status": "verified",
           "schemes": [
             "Verified using v2 scheme (APK Signature Scheme v2): true"
-          ],
-          "status": "verified"
+          ]
         },
-        "scanned_at": "2026-11-24T10:08:14Z",
         "virustotal": {
-          "checked_at": "2026-11-24T10:08:14Z",
-          "detections": [],
-          "harmless": 0,
-          "last_analysis_date": 1795502092,
-          "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/d769cc01418df7b3871f4930b57527c00b4bc58ea10522d674b30c35e37f8bd9",
-          "reputation": 0,
           "status": "found",
+          "malicious": 0,
           "suspicious": 0,
-          "undetected": 65
+          "undetected": 67,
+          "harmless": 0,
+          "reputation": 0,
+          "last_analysis_date": 1798854039,
+          "detections": [],
+          "permalink": "https://www.virustotal.com/gui/file/d0e8a4f9511f1b997d4e3c88206eda24ca61551f39368170545b7917f33d083c",
+          "checked_at": "2027-01-02T06:50:29Z"
         }
       },
-      "sha256": "d769cc01418df7b3871f4930b57527c00b4bc58ea10522d674b30c35e37f8bd9",
-      "size": 67260345,
-      "upstream_asset": "Hiddify-Android-arm64.apk",
-      "upstream_ref": "github:451019232:766742724:d769cc01418df7b3871f4930b57527c00b4bc58ea10522d674b30c35e37f8bd9",
-      "upstream_tag": "v5.9.15",
-      "upstream_url": "https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15",
-      "version_code": 50915,
-      "version_name": "5.9.15",
       "cert_sha256": [
         "454bf1f622d0fd5ebf93d4ce51fe5d4a93083b710bf2a01480cd570254c73d92"
       ],

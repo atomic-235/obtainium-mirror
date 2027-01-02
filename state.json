@@ -1,18 +1,18 @@
 {
   "apps": {
     "app.hiddify.com": {
-      "asset_name": "Hiddify-5.9.15.apk",
-      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Hiddify-5.9.15.apk",
+      "asset_name": "Hiddify-6.5.0.apk",
+      "asset_url": "https://github.com/atomic-235/obtainium-mirror/releases/download/apk-mirror/Hiddify-6.5.0.apk",
       "author": "hiddify",
       "cert_sha256": [
         "454bf1f622d0fd5ebf93d4ce51fe5d4a93083b710bf2a01480cd570254c73d92"
       ],
       "homepage": "https://github.com/hiddify/hiddify-app",
-      "mirrored_at": "2026-11-24T10:08:18Z",
+      "mirrored_at": "2027-01-02T06:50:33Z",
       "name": "Hiddify",
       "package": "app.hiddify.com",
       "proprietary": false,
-      "published_at": "2026-11-19T07:44:59Z",
+      "published_at": "2027-01-02T00:17:35Z",
       "security_scan": {
         "apksigner": {
           "schemes": [
@@ -20,28 +20,28 @@
           ],
           "status": "verified"
         },
-        "scanned_at": "2026-11-24T10:08:14Z",
+        "scanned_at": "2027-01-02T06:50:29Z",
         "virustotal": {
-          "checked_at": "2026-11-24T10:08:14Z",
+          "checked_at": "2027-01-02T06:50:29Z",
           "detections": [],
           "harmless": 0,
-          "last_analysis_date": 1795502092,
+          "last_analysis_date": 1798854039,
           "malicious": 0,
-          "permalink": "https://www.virustotal.com/gui/file/d769cc01418df7b3871f4930b57527c00b4bc58ea10522d674b30c35e37f8bd9",
+          "permalink": "https://www.virustotal.com/gui/file/d0e8a4f9511f1b997d4e3c88206eda24ca61551f39368170545b7917f33d083c",
           "reputation": 0,
           "status": "found",
           "suspicious": 0,
-          "undetected": 65
+          "undetected": 67
         }
       },
-      "sha256": "d769cc01418df7b3871f4930b57527c00b4bc58ea10522d674b30c35e37f8bd9",
-      "size": 67260345,
+      "sha256": "d0e8a4f9511f1b997d4e3c88206eda24ca61551f39368170545b7917f33d083c",
+      "size": 69075544,
       "upstream_asset": "Hiddify-Android-arm64.apk",
-      "upstream_ref": "github:451019232:766742724:d769cc01418df7b3871f4930b57527c00b4bc58ea10522d674b30c35e37f8bd9",
-      "upstream_tag": "v5.9.15",
-      "upstream_url": "https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15",
-      "version_code": 50915,
-      "version_name": "5.9.15"
+      "upstream_ref": "github:507059205:986662003:d0e8a4f9511f1b997d4e3c88206eda24ca61551f39368170545b7917f33d083c",
+      "upstream_tag": "v6.5.0",
+      "upstream_url": "https://github.com/hiddify/hiddify-app/releases/tag/v6.5.0",
+      "version_code": 60500,
+      "version_name": "6.5.0"
     },
     "ch.protonmail.android": {
       "asset_name": "Proton-Mail-7.12.14.apk",
